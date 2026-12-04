@@ -1,0 +1,71 @@
+{
+ "free|ALL": {
+  "KEPT": 849,
+  "PARTIAL": 69,
+  "UPGRADED": 42
+ },
+ "free|claude-opus-5-5": {
+  "KEPT": 192
+ },
+ "free|gemini-3.1-pro": {
+  "KEPT": 150,
+  "UPGRADED": 28,
+  "PARTIAL": 14
+ },
+ "free|gpt-5-mini": {
+  "KEPT": 140,
+  "PARTIAL": 38,
+  "UPGRADED": 14
+ },
+ "free|gpt-6-astra": {
+  "KEPT": 186,
+  "PARTIAL": 6
+ },
+ "free|gpt-6.1-sol": {
+  "KEPT": 181,
+  "PARTIAL": 11
+ },
+ "instruction|ALL": {
+  "KEPT": 959,
+  "PARTIAL": 1
+ },
+ "instruction|claude-opus-5-5": {
+  "KEPT": 192
+ },
+ "instruction|gemini-3.1-pro": {
+  "KEPT": 192
+ },
+ "instruction|gpt-5-mini": {
+  "KEPT": 191,
+  "PARTIAL": 1
+ },
+ "instruction|gpt-6-astra": {
+  "KEPT": 192
+ },
+ "instruction|gpt-6.1-sol": {
+  "KEPT": 192
+ },
+ "structured|ALL": {
+  "KEPT": 949,
+  "PARTIAL": 9,
+  "UPGRADED": 2
+ },
+ "structured|claude-opus-5-5": {
+  "KEPT": 192
+ },
+ "structured|gemini-3.1-pro": {
+  "KEPT": 186,
+  "PARTIAL": 4,
+  "UPGRADED": 2
+ },
+ "structured|gpt-5-mini": {
+  "KEPT": 187,
+  "PARTIAL": 5
+ },
+ "structured|gpt-6-astra": {
+  "KEPT": 192
+ },
+ "structured|gpt-6.1-sol": {
+  "KEPT": 192
+ }
+}

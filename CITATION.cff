@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this package, please cite the report."
+title: "Data and code for YaktAI Lab Report 4: Tell AI how old is too old"
+authors:
+  - family-names: Sakhawat
+    given-names: Muhammad
+    affiliation: "YaktAI Lab, Aura Platform LLC"
+    orcid: "https://orcid.org/0000-0001-6657-5809"
+date-released: 2026-12-03
+version: "1.0"
+doi: 10.5281/zenodo.24805312
+license: [Apache-2.0, CC-BY-4.0]

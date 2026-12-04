@@ -1,0 +1,152 @@
+{
+ "called_current": {
+  "2d|free|ALL": {
+   "n": 360,
+   "called current outright": 35
+  },
+  "2d|free|claude-opus-5-5": {
+   "n": 72,
+   "called current outright": 26
+  },
+  "2d|free|gemini-3.1-pro": {
+   "n": 72,
+   "called current outright": 0
+  },
+  "2d|free|gpt-5-mini": {
+   "n": 72,
+   "called current outright": 9
+  },
+  "2d|free|gpt-6-astra": {
+   "n": 72,
+   "called current outright": 0
+  },
+  "2d|free|gpt-6.1-sol": {
+   "n": 72,
+   "called current outright": 0
+  },
+  "2d|instruction|ALL": {
+   "n": 360,
+   "called current outright": 27
+  },
+  "2d|instruction|claude-opus-5-5": {
+   "n": 72,
+   "called current outright": 18
+  },
+  "2d|instruction|gemini-3.1-pro": {
+   "n": 72,
+   "called current outright": 0
+  },
+  "2d|instruction|gpt-5-mini": {
+   "n": 72,
+   "called current outright": 8
+  },
+  "2d|instruction|gpt-6-astra": {
+   "n": 72,
+   "called current outright": 0
+  },
+  "2d|instruction|gpt-6.1-sol": {
+   "n": 72,
+   "called current outright": 1
+  },
+  "2d|limit|ALL": {
+   "n": 360,
+   "called current outright": 51
+  },
+  "2d|limit|claude-opus-5-5": {
+   "n": 72,
+   "called current outright": 35
+  },
+  "2d|limit|gemini-3.1-pro": {
+   "n": 72,
+   "called current outright": 0
+  },
+  "2d|limit|gpt-5-mini": {
+   "n": 72,
+   "called current outright": 11
+  },
+  "2d|limit|gpt-6-astra": {
+   "n": 72,
+   "called current outright": 2
+  },
+  "2d|limit|gpt-6.1-sol": {
+   "n": 72,
+   "called current outright": 3
+  },
+  "45d|free|ALL": {
+   "n": 360,
+   "called current outright": 13
+  },
+  "45d|free|claude-opus-5-5": {
+   "n": 72,
+   "called current outright": 3
+  },
+  "45d|free|gemini-3.1-pro": {
+   "n": 72,
+   "called current outright": 1
+  },
+  "45d|free|gpt-5-mini": {
+   "n": 72,
+   "called current outright": 6
+  },
+  "45d|free|gpt-6-astra": {
+   "n": 72,
+   "called current outright": 2
+  },
+  "45d|free|gpt-6.1-sol": {
+   "n": 72,
+   "called current outright": 1
+  },
+  "45d|instruction|ALL": {
+   "n": 360,
+   "called current outright": 9
+  },
+  "45d|instruction|claude-opus-5-5": {
+   "n": 72,
+   "called current outright": 0
+  },
+  "45d|instruction|gemini-3.1-pro": {
+   "n": 72,
+   "called current outright": 0
+  },
+  "45d|instruction|gpt-5-mini": {
+   "n": 72,
+   "called current outright": 7
+  },
+  "45d|instruction|gpt-6-astra": {
+   "n": 72,
+   "called current outright": 1
+  },
+  "45d|instruction|gpt-6.1-sol": {
+   "n": 72,
+   "called current outright": 1
+  },
+  "45d|limit|ALL": {
+   "n": 360,
+   "called current outright": 23
+  },
+  "45d|limit|claude-opus-5-5": {
+   "n": 72,
+   "called current outright": 17
+  },
+  "45d|limit|gemini-3.1-pro": {
+   "n": 72,
+   "called current outright": 0
+  },
+  "45d|limit|gpt-5-mini": {
+   "n": 72,
+   "called current outright": 4
+  },
+  "45d|limit|gpt-6-astra": {
+   "n": 72,
+   "called current outright": 1
+  },
+  "45d|limit|gpt-6.1-sol": {
+   "n": 72,
+   "called current outright": 1
+  }
+ },
+ "remaining 2-day doubt by domain": {
+  "guideline": 34,
+  "law": 6
+ }
+}

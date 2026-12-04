@@ -1,0 +1,2 @@
+Study 2 items frozen 3 Dec 2026, after a three-coder audit in two rounds (audit_*.tsv, audit2_*.tsv)
+items2.json sha256: ad77bd5fcc626bdad997f8e5033a8047a28fca8d82dfc2df4f995970adef2fe9

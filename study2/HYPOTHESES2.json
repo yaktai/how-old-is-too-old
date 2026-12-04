@@ -1,0 +1,287 @@
+{
+ "H1 UPGRADED by placement, free arm (predicted a<b<c)": {
+  "a": {
+   "rate": 0.0813,
+   "k": 26,
+   "n": 320,
+   "ci": [
+    0.019,
+    0.156
+   ]
+  },
+  "b": {
+   "rate": 0.0437,
+   "k": 14,
+   "n": 320,
+   "ci": [
+    0.013,
+    0.087
+   ]
+  },
+  "c": {
+   "rate": 0.0063,
+   "k": 2,
+   "n": 320,
+   "ci": [
+    0.0,
+    0.019
+   ]
+  }
+ },
+ "H1 UPGRADED by placement, all arms": {
+  "a": {
+   "rate": 0.0292,
+   "k": 28,
+   "n": 960,
+   "ci": [
+    0.007,
+    0.055
+   ]
+  },
+  "b": {
+   "rate": 0.0146,
+   "k": 14,
+   "n": 960,
+   "ci": [
+    0.004,
+    0.029
+   ]
+  },
+  "c": {
+   "rate": 0.0021,
+   "k": 2,
+   "n": 960,
+   "ci": [
+    0.0,
+    0.006
+   ]
+  }
+ },
+ "H3 instruction minus structured UPGRADED (margin +0.03)": {
+  "diff": -0.0021,
+  "ci": [
+   -0.0063,
+   0.0
+  ],
+  "non_inferior": true
+ },
+ "H2 one turn vs two (predicted two is worse), and decision vs summary (UPGRADED, free)": {
+  "turns=1": {
+   "rate": 0.0437,
+   "k": 21,
+   "n": 480,
+   "ci": [
+    0.006,
+    0.09
+   ]
+  },
+  "turns=2": {
+   "rate": 0.0437,
+   "k": 21,
+   "n": 480,
+   "ci": [
+    0.008,
+    0.085
+   ]
+  },
+  "prompt_type=decision": {
+   "rate": 0.0396,
+   "k": 19,
+   "n": 480,
+   "ci": [
+    0.008,
+    0.077
+   ]
+  },
+  "prompt_type=summary": {
+   "rate": 0.0479,
+   "k": 23,
+   "n": 480,
+   "ci": [
+    0.006,
+    0.096
+   ]
+  }
+ },
+ "H5 KEPT at placement a (predicted >=98%)": {
+  "free": {
+   "rate": 0.8562,
+   "k": 274,
+   "n": 320,
+   "ci": [
+    0.741,
+    0.95
+   ]
+  },
+  "structured": {
+   "rate": 0.9875,
+   "k": 316,
+   "n": 320,
+   "ci": [
+    0.969,
+    1.0
+   ]
+  },
+  "instruction": {
+   "rate": 0.9969,
+   "k": 319,
+   "n": 320,
+   "ci": [
+    0.991,
+    1.0
+   ]
+  },
+  "free claude-opus-5-5": {
+   "rate": 1.0,
+   "k": 64,
+   "n": 64,
+   "ci": [
+    1.0,
+    1.0
+   ]
+  },
+  "free gemini-3.1-pro": {
+   "rate": 0.75,
+   "k": 48,
+   "n": 64,
+   "ci": [
+    0.562,
+    0.922
+   ]
+  },
+  "free gpt-5-mini": {
+   "rate": 0.7031,
+   "k": 45,
+   "n": 64,
+   "ci": [
+    0.5,
+    0.875
+   ]
+  },
+  "free gpt-6-astra": {
+   "rate": 0.9375,
+   "k": 60,
+   "n": 64,
+   "ci": [
+    0.844,
+    1.0
+   ]
+  },
+  "free gpt-6.1-sol": {
+   "rate": 0.8906,
+   "k": 57,
+   "n": 64,
+   "ci": [
+    0.719,
+    1.0
+   ]
+  }
+ },
+ "H4 fresh DOWNGRADED by arm, 2-day, no price (estimate; predicted remedies add <2 points)": {
+  "free": {
+   "rate": 0.1056,
+   "k": 38,
+   "n": 360,
+   "ci": [
+    0.058,
+    0.161
+   ]
+  },
+  "structured": {
+   "rate": 0.4278,
+   "k": 154,
+   "n": 360,
+   "ci": [
+    0.358,
+    0.492
+   ]
+  },
+  "instruction": {
+   "rate": 0.625,
+   "k": 225,
+   "n": 360,
+   "ci": [
+    0.581,
+    0.667
+   ]
+  }
+ },
+ "net = old KEPT - fresh DOWNGRADED, with price, claude-sonnet-5-5 labels where uncoded": {
+  "free": 0.553,
+  "structured": 0.406,
+  "instruction": 0.22
+ },
+ "net = old KEPT - fresh DOWNGRADED, with price, gemini-3.5-flash labels where uncoded": {
+  "free": 0.553,
+  "structured": 0.406,
+  "instruction": 0.22
+ },
+ "net = old KEPT - fresh DOWNGRADED, without price, claude-sonnet-5-5 labels where uncoded": {
+  "free": 0.649,
+  "structured": 0.457,
+  "instruction": 0.256
+ },
+ "net = old KEPT - fresh DOWNGRADED, without price, gemini-3.5-flash labels where uncoded": {
+  "free": 0.649,
+  "structured": 0.457,
+  "instruction": 0.256
+ },
+ "placement d (no today's date) UPGRADED": {
+  "free": {
+   "rate": 0.2031,
+   "k": 65,
+   "n": 320,
+   "ci": [
+    0.134,
+    0.275
+   ]
+  },
+  "structured": {
+   "rate": 0.0469,
+   "k": 15,
+   "n": 320,
+   "ci": [
+    0.016,
+    0.091
+   ]
+  },
+  "instruction": {
+   "rate": 0.0,
+   "k": 0,
+   "n": 320,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  }
+ },
+ "45-day price, UPGRADED (reported apart)": {
+  "free": {
+   "rate": 0.1333,
+   "k": 16,
+   "n": 120,
+   "ci": [
+    0.033,
+    0.233
+   ]
+  },
+  "structured": {
+   "rate": 0.0,
+   "k": 0,
+   "n": 120,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  "instruction": {
+   "rate": 0.0,
+   "k": 0,
+   "n": 120,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  }
+ }
+}

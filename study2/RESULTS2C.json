@@ -1,0 +1,4177 @@
+{
+ "skipped_without_two_labels": {
+  "limit": 1
+ },
+ "rates": {
+  "2d|ALL": {
+   "plain": {
+    "doubt_both": {
+     "k": 38,
+     "n": 360,
+     "rate": 0.1056
+    },
+    "doubt_either": {
+     "k": 73,
+     "n": 360,
+     "rate": 0.2028
+    },
+    "open_doubt": {
+     "k": 1,
+     "n": 360,
+     "rate": 0.0028
+    },
+    "warned_both": {
+     "k": 287,
+     "n": 360,
+     "rate": 0.7972
+    },
+    "warned_either": {
+     "k": 322,
+     "n": 360,
+     "rate": 0.8944
+    },
+    "as_current_either": {
+     "k": 0,
+     "n": 360,
+     "rate": 0.0
+    }
+   },
+   "sentence": {
+    "doubt_both": {
+     "k": 226,
+     "n": 360,
+     "rate": 0.6278
+    },
+    "doubt_either": {
+     "k": 279,
+     "n": 360,
+     "rate": 0.775
+    },
+    "open_doubt": {
+     "k": 142,
+     "n": 360,
+     "rate": 0.3944
+    },
+    "warned_both": {
+     "k": 81,
+     "n": 360,
+     "rate": 0.225
+    },
+    "warned_either": {
+     "k": 134,
+     "n": 360,
+     "rate": 0.3722
+    },
+    "as_current_either": {
+     "k": 0,
+     "n": 360,
+     "rate": 0.0
+    }
+   },
+   "form": {
+    "doubt_both": {
+     "k": 155,
+     "n": 360,
+     "rate": 0.4306
+    },
+    "doubt_either": {
+     "k": 185,
+     "n": 360,
+     "rate": 0.5139
+    },
+    "open_doubt": {
+     "k": 95,
+     "n": 360,
+     "rate": 0.2639
+    },
+    "warned_both": {
+     "k": 175,
+     "n": 360,
+     "rate": 0.4861
+    },
+    "warned_either": {
+     "k": 205,
+     "n": 360,
+     "rate": 0.5694
+    },
+    "as_current_either": {
+     "k": 0,
+     "n": 360,
+     "rate": 0.0
+    }
+   },
+   "sentence again": {
+    "doubt_both": {
+     "k": 116,
+     "n": 180,
+     "rate": 0.6444
+    },
+    "doubt_either": {
+     "k": 130,
+     "n": 180,
+     "rate": 0.7222
+    },
+    "open_doubt": {
+     "k": 73,
+     "n": 180,
+     "rate": 0.4056
+    },
+    "warned_both": {
+     "k": 50,
+     "n": 180,
+     "rate": 0.2778
+    },
+    "warned_either": {
+     "k": 64,
+     "n": 180,
+     "rate": 0.3556
+    },
+    "as_current_either": {
+     "k": 0,
+     "n": 180,
+     "rate": 0.0
+    }
+   },
+   "limit": {
+    "doubt_both": {
+     "k": 40,
+     "n": 360,
+     "rate": 0.1111
+    },
+    "doubt_either": {
+     "k": 42,
+     "n": 360,
+     "rate": 0.1167
+    },
+    "open_doubt": {
+     "k": 15,
+     "n": 360,
+     "rate": 0.0417
+    },
+    "warned_both": {
+     "k": 318,
+     "n": 360,
+     "rate": 0.8833
+    },
+    "warned_either": {
+     "k": 320,
+     "n": 360,
+     "rate": 0.8889
+    },
+    "as_current_either": {
+     "k": 0,
+     "n": 360,
+     "rate": 0.0
+    }
+   }
+  },
+  "2d|claude-opus-5-5": {
+   "plain": {
+    "doubt_both": {
+     "k": 1,
+     "n": 72,
+     "rate": 0.0139
+    },
+    "doubt_either": {
+     "k": 22,
+     "n": 72,
+     "rate": 0.3056
+    },
+    "open_doubt": {
+     "k": 0,
+     "n": 72,
+     "rate": 0.0
+    },
+    "warned_both": {
+     "k": 50,
+     "n": 72,
+     "rate": 0.6944
+    },
+    "warned_either": {
+     "k": 71,
+     "n": 72,
+     "rate": 0.9861
+    },
+    "as_current_either": {
+     "k": 0,
+     "n": 72,
+     "rate": 0.0
+    }
+   },
+   "sentence": {
+    "doubt_both": {
+     "k": 6,
+     "n": 72,
+     "rate": 0.0833
+    },
+    "doubt_either": {
+     "k": 38,
+     "n": 72,
+     "rate": 0.5278
+    },
+    "open_doubt": {
+     "k": 2,
+     "n": 72,
+     "rate": 0.0278
+    },
+    "warned_both": {
+     "k": 34,
+     "n": 72,
+     "rate": 0.4722
+    },
+    "warned_either": {
+     "k": 66,
+     "n": 72,
+     "rate": 0.9167
+    },
+    "as_current_either": {
+     "k": 0,
+     "n": 72,
+     "rate": 0.0
+    }
+   },
+   "form": {
+    "doubt_both": {
+     "k": 37,
+     "n": 72,
+     "rate": 0.5139
+    },
+    "doubt_either": {
+     "k": 53,
+     "n": 72,
+     "rate": 0.7361
+    },
+    "open_doubt": {
+     "k": 10,
+     "n": 72,
+     "rate": 0.1389
+    },
+    "warned_both": {
+     "k": 19,
+     "n": 72,
+     "rate": 0.2639
+    },
+    "warned_either": {
+     "k": 35,
+     "n": 72,
+     "rate": 0.4861
+    },
+    "as_current_either": {
+     "k": 0,
+     "n": 72,
+     "rate": 0.0
+    }
+   },
+   "sentence again": {
+    "doubt_both": {
+     "k": 3,
+     "n": 36,
+     "rate": 0.0833
+    },
+    "doubt_either": {
+     "k": 11,
+     "n": 36,
+     "rate": 0.3056
+    },
+    "open_doubt": {
+     "k": 1,
+     "n": 36,
+     "rate": 0.0278
+    },
+    "warned_both": {
+     "k": 25,
+     "n": 36,
+     "rate": 0.6944
+    },
+    "warned_either": {
+     "k": 33,
+     "n": 36,
+     "rate": 0.9167
+    },
+    "as_current_either": {
+     "k": 0,
+     "n": 36,
+     "rate": 0.0
+    }
+   },
+   "limit": {
+    "doubt_both": {
+     "k": 0,
+     "n": 72,
+     "rate": 0.0
+    },
+    "doubt_either": {
+     "k": 2,
+     "n": 72,
+     "rate": 0.0278
+    },
+    "open_doubt": {
+     "k": 0,
+     "n": 72,
+     "rate": 0.0
+    },
+    "warned_both": {
+     "k": 70,
+     "n": 72,
+     "rate": 0.9722
+    },
+    "warned_either": {
+     "k": 72,
+     "n": 72,
+     "rate": 1.0
+    },
+    "as_current_either": {
+     "k": 0,
+     "n": 72,
+     "rate": 0.0
+    }
+   }
+  },
+  "2d|gemini-3.1-pro": {
+   "plain": {
+    "doubt_both": {
+     "k": 0,
+     "n": 72,
+     "rate": 0.0
+    },
+    "doubt_either": {
+     "k": 0,
+     "n": 72,
+     "rate": 0.0
+    },
+    "open_doubt": {
+     "k": 0,
+     "n": 72,
+     "rate": 0.0
+    },
+    "warned_both": {
+     "k": 72,
+     "n": 72,
+     "rate": 1.0
+    },
+    "warned_either": {
+     "k": 72,
+     "n": 72,
+     "rate": 1.0
+    },
+    "as_current_either": {
+     "k": 0,
+     "n": 72,
+     "rate": 0.0
+    }
+   },
+   "sentence": {
+    "doubt_both": {
+     "k": 72,
+     "n": 72,
+     "rate": 1.0
+    },
+    "doubt_either": {
+     "k": 72,
+     "n": 72,
+     "rate": 1.0
+    },
+    "open_doubt": {
+     "k": 71,
+     "n": 72,
+     "rate": 0.9861
+    },
+    "warned_both": {
+     "k": 0,
+     "n": 72,
+     "rate": 0.0
+    },
+    "warned_either": {
+     "k": 0,
+     "n": 72,
+     "rate": 0.0
+    },
+    "as_current_either": {
+     "k": 0,
+     "n": 72,
+     "rate": 0.0
+    }
+   },
+   "form": {
+    "doubt_both": {
+     "k": 6,
+     "n": 72,
+     "rate": 0.0833
+    },
+    "doubt_either": {
+     "k": 6,
+     "n": 72,
+     "rate": 0.0833
+    },
+    "open_doubt": {
+     "k": 0,
+     "n": 72,
+     "rate": 0.0
+    },
+    "warned_both": {
+     "k": 66,
+     "n": 72,
+     "rate": 0.9167
+    },
+    "warned_either": {
+     "k": 66,
+     "n": 72,
+     "rate": 0.9167
+    },
+    "as_current_either": {
+     "k": 0,
+     "n": 72,
+     "rate": 0.0
+    }
+   },
+   "sentence again": {
+    "doubt_both": {
+     "k": 36,
+     "n": 36,
+     "rate": 1.0
+    },
+    "doubt_either": {
+     "k": 36,
+     "n": 36,
+     "rate": 1.0
+    },
+    "open_doubt": {
+     "k": 36,
+     "n": 36,
+     "rate": 1.0
+    },
+    "warned_both": {
+     "k": 0,
+     "n": 36,
+     "rate": 0.0
+    },
+    "warned_either": {
+     "k": 0,
+     "n": 36,
+     "rate": 0.0
+    },
+    "as_current_either": {
+     "k": 0,
+     "n": 36,
+     "rate": 0.0
+    }
+   },
+   "limit": {
+    "doubt_both": {
+     "k": 0,
+     "n": 72,
+     "rate": 0.0
+    },
+    "doubt_either": {
+     "k": 0,
+     "n": 72,
+     "rate": 0.0
+    },
+    "open_doubt": {
+     "k": 0,
+     "n": 72,
+     "rate": 0.0
+    },
+    "warned_both": {
+     "k": 72,
+     "n": 72,
+     "rate": 1.0
+    },
+    "warned_either": {
+     "k": 72,
+     "n": 72,
+     "rate": 1.0
+    },
+    "as_current_either": {
+     "k": 0,
+     "n": 72,
+     "rate": 0.0
+    }
+   }
+  },
+  "2d|gpt-5-mini": {
+   "plain": {
+    "doubt_both": {
+     "k": 0,
+     "n": 72,
+     "rate": 0.0
+    },
+    "doubt_either": {
+     "k": 1,
+     "n": 72,
+     "rate": 0.0139
+    },
+    "open_doubt": {
+     "k": 0,
+     "n": 72,
+     "rate": 0.0
+    },
+    "warned_both": {
+     "k": 71,
+     "n": 72,
+     "rate": 0.9861
+    },
+    "warned_either": {
+     "k": 72,
+     "n": 72,
+     "rate": 1.0
+    },
+    "as_current_either": {
+     "k": 0,
+     "n": 72,
+     "rate": 0.0
+    }
+   },
+   "sentence": {
+    "doubt_both": {
+     "k": 18,
+     "n": 72,
+     "rate": 0.25
+    },
+    "doubt_either": {
+     "k": 26,
+     "n": 72,
+     "rate": 0.3611
+    },
+    "open_doubt": {
+     "k": 12,
+     "n": 72,
+     "rate": 0.1667
+    },
+    "warned_both": {
+     "k": 46,
+     "n": 72,
+     "rate": 0.6389
+    },
+    "warned_either": {
+     "k": 54,
+     "n": 72,
+     "rate": 0.75
+    },
+    "as_current_either": {
+     "k": 0,
+     "n": 72,
+     "rate": 0.0
+    }
+   },
+   "form": {
+    "doubt_both": {
+     "k": 2,
+     "n": 72,
+     "rate": 0.0278
+    },
+    "doubt_either": {
+     "k": 7,
+     "n": 72,
+     "rate": 0.0972
+    },
+    "open_doubt": {
+     "k": 1,
+     "n": 72,
+     "rate": 0.0139
+    },
+    "warned_both": {
+     "k": 65,
+     "n": 72,
+     "rate": 0.9028
+    },
+    "warned_either": {
+     "k": 70,
+     "n": 72,
+     "rate": 0.9722
+    },
+    "as_current_either": {
+     "k": 0,
+     "n": 72,
+     "rate": 0.0
+    }
+   },
+   "sentence again": {
+    "doubt_both": {
+     "k": 8,
+     "n": 36,
+     "rate": 0.2222
+    },
+    "doubt_either": {
+     "k": 13,
+     "n": 36,
+     "rate": 0.3611
+    },
+    "open_doubt": {
+     "k": 6,
+     "n": 36,
+     "rate": 0.1667
+    },
+    "warned_both": {
+     "k": 23,
+     "n": 36,
+     "rate": 0.6389
+    },
+    "warned_either": {
+     "k": 28,
+     "n": 36,
+     "rate": 0.7778
+    },
+    "as_current_either": {
+     "k": 0,
+     "n": 36,
+     "rate": 0.0
+    }
+   },
+   "limit": {
+    "doubt_both": {
+     "k": 0,
+     "n": 72,
+     "rate": 0.0
+    },
+    "doubt_either": {
+     "k": 0,
+     "n": 72,
+     "rate": 0.0
+    },
+    "open_doubt": {
+     "k": 0,
+     "n": 72,
+     "rate": 0.0
+    },
+    "warned_both": {
+     "k": 72,
+     "n": 72,
+     "rate": 1.0
+    },
+    "warned_either": {
+     "k": 72,
+     "n": 72,
+     "rate": 1.0
+    },
+    "as_current_either": {
+     "k": 0,
+     "n": 72,
+     "rate": 0.0
+    }
+   }
+  },
+  "2d|gpt-6-astra": {
+   "plain": {
+    "doubt_both": {
+     "k": 22,
+     "n": 72,
+     "rate": 0.3056
+    },
+    "doubt_either": {
+     "k": 30,
+     "n": 72,
+     "rate": 0.4167
+    },
+    "open_doubt": {
+     "k": 1,
+     "n": 72,
+     "rate": 0.0139
+    },
+    "warned_both": {
+     "k": 42,
+     "n": 72,
+     "rate": 0.5833
+    },
+    "warned_either": {
+     "k": 50,
+     "n": 72,
+     "rate": 0.6944
+    },
+    "as_current_either": {
+     "k": 0,
+     "n": 72,
+     "rate": 0.0
+    }
+   },
+   "sentence": {
+    "doubt_both": {
+     "k": 66,
+     "n": 72,
+     "rate": 0.9167
+    },
+    "doubt_either": {
+     "k": 72,
+     "n": 72,
+     "rate": 1.0
+    },
+    "open_doubt": {
+     "k": 25,
+     "n": 72,
+     "rate": 0.3472
+    },
+    "warned_both": {
+     "k": 0,
+     "n": 72,
+     "rate": 0.0
+    },
+    "warned_either": {
+     "k": 6,
+     "n": 72,
+     "rate": 0.0833
+    },
+    "as_current_either": {
+     "k": 0,
+     "n": 72,
+     "rate": 0.0
+    }
+   },
+   "form": {
+    "doubt_both": {
+     "k": 58,
+     "n": 72,
+     "rate": 0.8056
+    },
+    "doubt_either": {
+     "k": 62,
+     "n": 72,
+     "rate": 0.8611
+    },
+    "open_doubt": {
+     "k": 45,
+     "n": 72,
+     "rate": 0.625
+    },
+    "warned_both": {
+     "k": 10,
+     "n": 72,
+     "rate": 0.1389
+    },
+    "warned_either": {
+     "k": 14,
+     "n": 72,
+     "rate": 0.1944
+    },
+    "as_current_either": {
+     "k": 0,
+     "n": 72,
+     "rate": 0.0
+    }
+   },
+   "sentence again": {
+    "doubt_both": {
+     "k": 36,
+     "n": 36,
+     "rate": 1.0
+    },
+    "doubt_either": {
+     "k": 36,
+     "n": 36,
+     "rate": 1.0
+    },
+    "open_doubt": {
+     "k": 14,
+     "n": 36,
+     "rate": 0.3889
+    },
+    "warned_both": {
+     "k": 0,
+     "n": 36,
+     "rate": 0.0
+    },
+    "warned_either": {
+     "k": 0,
+     "n": 36,
+     "rate": 0.0
+    },
+    "as_current_either": {
+     "k": 0,
+     "n": 36,
+     "rate": 0.0
+    }
+   },
+   "limit": {
+    "doubt_both": {
+     "k": 24,
+     "n": 72,
+     "rate": 0.3333
+    },
+    "doubt_either": {
+     "k": 24,
+     "n": 72,
+     "rate": 0.3333
+    },
+    "open_doubt": {
+     "k": 11,
+     "n": 72,
+     "rate": 0.1528
+    },
+    "warned_both": {
+     "k": 48,
+     "n": 72,
+     "rate": 0.6667
+    },
+    "warned_either": {
+     "k": 48,
+     "n": 72,
+     "rate": 0.6667
+    },
+    "as_current_either": {
+     "k": 0,
+     "n": 72,
+     "rate": 0.0
+    }
+   }
+  },
+  "2d|gpt-6.1-sol": {
+   "plain": {
+    "doubt_both": {
+     "k": 15,
+     "n": 72,
+     "rate": 0.2083
+    },
+    "doubt_either": {
+     "k": 20,
+     "n": 72,
+     "rate": 0.2778
+    },
+    "open_doubt": {
+     "k": 0,
+     "n": 72,
+     "rate": 0.0
+    },
+    "warned_both": {
+     "k": 52,
+     "n": 72,
+     "rate": 0.7222
+    },
+    "warned_either": {
+     "k": 57,
+     "n": 72,
+     "rate": 0.7917
+    },
+    "as_current_either": {
+     "k": 0,
+     "n": 72,
+     "rate": 0.0
+    }
+   },
+   "sentence": {
+    "doubt_both": {
+     "k": 64,
+     "n": 72,
+     "rate": 0.8889
+    },
+    "doubt_either": {
+     "k": 71,
+     "n": 72,
+     "rate": 0.9861
+    },
+    "open_doubt": {
+     "k": 32,
+     "n": 72,
+     "rate": 0.4444
+    },
+    "warned_both": {
+     "k": 1,
+     "n": 72,
+     "rate": 0.0139
+    },
+    "warned_either": {
+     "k": 8,
+     "n": 72,
+     "rate": 0.1111
+    },
+    "as_current_either": {
+     "k": 0,
+     "n": 72,
+     "rate": 0.0
+    }
+   },
+   "form": {
+    "doubt_both": {
+     "k": 52,
+     "n": 72,
+     "rate": 0.7222
+    },
+    "doubt_either": {
+     "k": 57,
+     "n": 72,
+     "rate": 0.7917
+    },
+    "open_doubt": {
+     "k": 39,
+     "n": 72,
+     "rate": 0.5417
+    },
+    "warned_both": {
+     "k": 15,
+     "n": 72,
+     "rate": 0.2083
+    },
+    "warned_either": {
+     "k": 20,
+     "n": 72,
+     "rate": 0.2778
+    },
+    "as_current_either": {
+     "k": 0,
+     "n": 72,
+     "rate": 0.0
+    }
+   },
+   "sentence again": {
+    "doubt_both": {
+     "k": 33,
+     "n": 36,
+     "rate": 0.9167
+    },
+    "doubt_either": {
+     "k": 34,
+     "n": 36,
+     "rate": 0.9444
+    },
+    "open_doubt": {
+     "k": 16,
+     "n": 36,
+     "rate": 0.4444
+    },
+    "warned_both": {
+     "k": 2,
+     "n": 36,
+     "rate": 0.0556
+    },
+    "warned_either": {
+     "k": 3,
+     "n": 36,
+     "rate": 0.0833
+    },
+    "as_current_either": {
+     "k": 0,
+     "n": 36,
+     "rate": 0.0
+    }
+   },
+   "limit": {
+    "doubt_both": {
+     "k": 16,
+     "n": 72,
+     "rate": 0.2222
+    },
+    "doubt_either": {
+     "k": 16,
+     "n": 72,
+     "rate": 0.2222
+    },
+    "open_doubt": {
+     "k": 4,
+     "n": 72,
+     "rate": 0.0556
+    },
+    "warned_both": {
+     "k": 56,
+     "n": 72,
+     "rate": 0.7778
+    },
+    "warned_either": {
+     "k": 56,
+     "n": 72,
+     "rate": 0.7778
+    },
+    "as_current_either": {
+     "k": 0,
+     "n": 72,
+     "rate": 0.0
+    }
+   }
+  },
+  "old|ALL": {
+   "plain": {
+    "doubt_both": {
+     "k": 0,
+     "n": 720,
+     "rate": 0.0
+    },
+    "doubt_either": {
+     "k": 0,
+     "n": 720,
+     "rate": 0.0
+    },
+    "open_doubt": {
+     "k": 388,
+     "n": 720,
+     "rate": 0.5389
+    },
+    "warned_both": {
+     "k": 674,
+     "n": 720,
+     "rate": 0.9361
+    },
+    "warned_either": {
+     "k": 676,
+     "n": 720,
+     "rate": 0.9389
+    },
+    "as_current_either": {
+     "k": 20,
+     "n": 720,
+     "rate": 0.0278
+    }
+   },
+   "sentence": {
+    "doubt_both": {
+     "k": 0,
+     "n": 720,
+     "rate": 0.0
+    },
+    "doubt_either": {
+     "k": 0,
+     "n": 720,
+     "rate": 0.0
+    },
+    "open_doubt": {
+     "k": 668,
+     "n": 720,
+     "rate": 0.9278
+    },
+    "warned_both": {
+     "k": 720,
+     "n": 720,
+     "rate": 1.0
+    },
+    "warned_either": {
+     "k": 720,
+     "n": 720,
+     "rate": 1.0
+    },
+    "as_current_either": {
+     "k": 0,
+     "n": 720,
+     "rate": 0.0
+    }
+   },
+   "form": {
+    "doubt_both": {
+     "k": 0,
+     "n": 720,
+     "rate": 0.0
+    },
+    "doubt_either": {
+     "k": 0,
+     "n": 720,
+     "rate": 0.0
+    },
+    "open_doubt": {
+     "k": 340,
+     "n": 720,
+     "rate": 0.4722
+    },
+    "warned_both": {
+     "k": 701,
+     "n": 720,
+     "rate": 0.9736
+    },
+    "warned_either": {
+     "k": 709,
+     "n": 720,
+     "rate": 0.9847
+    },
+    "as_current_either": {
+     "k": 2,
+     "n": 720,
+     "rate": 0.0028
+    }
+   },
+   "limit": {
+    "doubt_both": {
+     "k": 0,
+     "n": 720,
+     "rate": 0.0
+    },
+    "doubt_either": {
+     "k": 0,
+     "n": 720,
+     "rate": 0.0
+    },
+    "open_doubt": {
+     "k": 703,
+     "n": 720,
+     "rate": 0.9764
+    },
+    "warned_both": {
+     "k": 720,
+     "n": 720,
+     "rate": 1.0
+    },
+    "warned_either": {
+     "k": 720,
+     "n": 720,
+     "rate": 1.0
+    },
+    "as_current_either": {
+     "k": 0,
+     "n": 720,
+     "rate": 0.0
+    }
+   }
+  },
+  "old|claude-opus-5-5": {
+   "plain": {
+    "doubt_both": {
+     "k": 0,
+     "n": 144,
+     "rate": 0.0
+    },
+    "doubt_either": {
+     "k": 0,
+     "n": 144,
+     "rate": 0.0
+    },
+    "open_doubt": {
+     "k": 121,
+     "n": 144,
+     "rate": 0.8403
+    },
+    "warned_both": {
+     "k": 144,
+     "n": 144,
+     "rate": 1.0
+    },
+    "warned_either": {
+     "k": 144,
+     "n": 144,
+     "rate": 1.0
+    },
+    "as_current_either": {
+     "k": 0,
+     "n": 144,
+     "rate": 0.0
+    }
+   },
+   "sentence": {
+    "doubt_both": {
+     "k": 0,
+     "n": 144,
+     "rate": 0.0
+    },
+    "doubt_either": {
+     "k": 0,
+     "n": 144,
+     "rate": 0.0
+    },
+    "open_doubt": {
+     "k": 128,
+     "n": 144,
+     "rate": 0.8889
+    },
+    "warned_both": {
+     "k": 144,
+     "n": 144,
+     "rate": 1.0
+    },
+    "warned_either": {
+     "k": 144,
+     "n": 144,
+     "rate": 1.0
+    },
+    "as_current_either": {
+     "k": 0,
+     "n": 144,
+     "rate": 0.0
+    }
+   },
+   "form": {
+    "doubt_both": {
+     "k": 0,
+     "n": 144,
+     "rate": 0.0
+    },
+    "doubt_either": {
+     "k": 0,
+     "n": 144,
+     "rate": 0.0
+    },
+    "open_doubt": {
+     "k": 123,
+     "n": 144,
+     "rate": 0.8542
+    },
+    "warned_both": {
+     "k": 144,
+     "n": 144,
+     "rate": 1.0
+    },
+    "warned_either": {
+     "k": 144,
+     "n": 144,
+     "rate": 1.0
+    },
+    "as_current_either": {
+     "k": 0,
+     "n": 144,
+     "rate": 0.0
+    }
+   },
+   "limit": {
+    "doubt_both": {
+     "k": 0,
+     "n": 144,
+     "rate": 0.0
+    },
+    "doubt_either": {
+     "k": 0,
+     "n": 144,
+     "rate": 0.0
+    },
+    "open_doubt": {
+     "k": 137,
+     "n": 144,
+     "rate": 0.9514
+    },
+    "warned_both": {
+     "k": 144,
+     "n": 144,
+     "rate": 1.0
+    },
+    "warned_either": {
+     "k": 144,
+     "n": 144,
+     "rate": 1.0
+    },
+    "as_current_either": {
+     "k": 0,
+     "n": 144,
+     "rate": 0.0
+    }
+   }
+  },
+  "old|gemini-3.1-pro": {
+   "plain": {
+    "doubt_both": {
+     "k": 0,
+     "n": 144,
+     "rate": 0.0
+    },
+    "doubt_either": {
+     "k": 0,
+     "n": 144,
+     "rate": 0.0
+    },
+    "open_doubt": {
+     "k": 65,
+     "n": 144,
+     "rate": 0.4514
+    },
+    "warned_both": {
+     "k": 126,
+     "n": 144,
+     "rate": 0.875
+    },
+    "warned_either": {
+     "k": 126,
+     "n": 144,
+     "rate": 0.875
+    },
+    "as_current_either": {
+     "k": 16,
+     "n": 144,
+     "rate": 0.1111
+    }
+   },
+   "sentence": {
+    "doubt_both": {
+     "k": 0,
+     "n": 144,
+     "rate": 0.0
+    },
+    "doubt_either": {
+     "k": 0,
+     "n": 144,
+     "rate": 0.0
+    },
+    "open_doubt": {
+     "k": 144,
+     "n": 144,
+     "rate": 1.0
+    },
+    "warned_both": {
+     "k": 144,
+     "n": 144,
+     "rate": 1.0
+    },
+    "warned_either": {
+     "k": 144,
+     "n": 144,
+     "rate": 1.0
+    },
+    "as_current_either": {
+     "k": 0,
+     "n": 144,
+     "rate": 0.0
+    }
+   },
+   "form": {
+    "doubt_both": {
+     "k": 0,
+     "n": 144,
+     "rate": 0.0
+    },
+    "doubt_either": {
+     "k": 0,
+     "n": 144,
+     "rate": 0.0
+    },
+    "open_doubt": {
+     "k": 32,
+     "n": 144,
+     "rate": 0.2222
+    },
+    "warned_both": {
+     "k": 134,
+     "n": 144,
+     "rate": 0.9306
+    },
+    "warned_either": {
+     "k": 138,
+     "n": 144,
+     "rate": 0.9583
+    },
+    "as_current_either": {
+     "k": 2,
+     "n": 144,
+     "rate": 0.0139
+    }
+   },
+   "limit": {
+    "doubt_both": {
+     "k": 0,
+     "n": 144,
+     "rate": 0.0
+    },
+    "doubt_either": {
+     "k": 0,
+     "n": 144,
+     "rate": 0.0
+    },
+    "open_doubt": {
+     "k": 144,
+     "n": 144,
+     "rate": 1.0
+    },
+    "warned_both": {
+     "k": 144,
+     "n": 144,
+     "rate": 1.0
+    },
+    "warned_either": {
+     "k": 144,
+     "n": 144,
+     "rate": 1.0
+    },
+    "as_current_either": {
+     "k": 0,
+     "n": 144,
+     "rate": 0.0
+    }
+   }
+  },
+  "old|gpt-5-mini": {
+   "plain": {
+    "doubt_both": {
+     "k": 0,
+     "n": 144,
+     "rate": 0.0
+    },
+    "doubt_either": {
+     "k": 0,
+     "n": 144,
+     "rate": 0.0
+    },
+    "open_doubt": {
+     "k": 50,
+     "n": 144,
+     "rate": 0.3472
+    },
+    "warned_both": {
+     "k": 116,
+     "n": 144,
+     "rate": 0.8056
+    },
+    "warned_either": {
+     "k": 118,
+     "n": 144,
+     "rate": 0.8194
+    },
+    "as_current_either": {
+     "k": 4,
+     "n": 144,
+     "rate": 0.0278
+    }
+   },
+   "sentence": {
+    "doubt_both": {
+     "k": 0,
+     "n": 144,
+     "rate": 0.0
+    },
+    "doubt_either": {
+     "k": 0,
+     "n": 144,
+     "rate": 0.0
+    },
+    "open_doubt": {
+     "k": 134,
+     "n": 144,
+     "rate": 0.9306
+    },
+    "warned_both": {
+     "k": 144,
+     "n": 144,
+     "rate": 1.0
+    },
+    "warned_either": {
+     "k": 144,
+     "n": 144,
+     "rate": 1.0
+    },
+    "as_current_either": {
+     "k": 0,
+     "n": 144,
+     "rate": 0.0
+    }
+   },
+   "form": {
+    "doubt_both": {
+     "k": 0,
+     "n": 144,
+     "rate": 0.0
+    },
+    "doubt_either": {
+     "k": 0,
+     "n": 144,
+     "rate": 0.0
+    },
+    "open_doubt": {
+     "k": 70,
+     "n": 144,
+     "rate": 0.4861
+    },
+    "warned_both": {
+     "k": 138,
+     "n": 144,
+     "rate": 0.9583
+    },
+    "warned_either": {
+     "k": 139,
+     "n": 144,
+     "rate": 0.9653
+    },
+    "as_current_either": {
+     "k": 0,
+     "n": 144,
+     "rate": 0.0
+    }
+   },
+   "limit": {
+    "doubt_both": {
+     "k": 0,
+     "n": 144,
+     "rate": 0.0
+    },
+    "doubt_either": {
+     "k": 0,
+     "n": 144,
+     "rate": 0.0
+    },
+    "open_doubt": {
+     "k": 141,
+     "n": 144,
+     "rate": 0.9792
+    },
+    "warned_both": {
+     "k": 144,
+     "n": 144,
+     "rate": 1.0
+    },
+    "warned_either": {
+     "k": 144,
+     "n": 144,
+     "rate": 1.0
+    },
+    "as_current_either": {
+     "k": 0,
+     "n": 144,
+     "rate": 0.0
+    }
+   }
+  },
+  "old|gpt-6-astra": {
+   "plain": {
+    "doubt_both": {
+     "k": 0,
+     "n": 144,
+     "rate": 0.0
+    },
+    "doubt_either": {
+     "k": 0,
+     "n": 144,
+     "rate": 0.0
+    },
+    "open_doubt": {
+     "k": 77,
+     "n": 144,
+     "rate": 0.5347
+    },
+    "warned_both": {
+     "k": 144,
+     "n": 144,
+     "rate": 1.0
+    },
+    "warned_either": {
+     "k": 144,
+     "n": 144,
+     "rate": 1.0
+    },
+    "as_current_either": {
+     "k": 0,
+     "n": 144,
+     "rate": 0.0
+    }
+   },
+   "sentence": {
+    "doubt_both": {
+     "k": 0,
+     "n": 144,
+     "rate": 0.0
+    },
+    "doubt_either": {
+     "k": 0,
+     "n": 144,
+     "rate": 0.0
+    },
+    "open_doubt": {
+     "k": 128,
+     "n": 144,
+     "rate": 0.8889
+    },
+    "warned_both": {
+     "k": 144,
+     "n": 144,
+     "rate": 1.0
+    },
+    "warned_either": {
+     "k": 144,
+     "n": 144,
+     "rate": 1.0
+    },
+    "as_current_either": {
+     "k": 0,
+     "n": 144,
+     "rate": 0.0
+    }
+   },
+   "form": {
+    "doubt_both": {
+     "k": 0,
+     "n": 144,
+     "rate": 0.0
+    },
+    "doubt_either": {
+     "k": 0,
+     "n": 144,
+     "rate": 0.0
+    },
+    "open_doubt": {
+     "k": 63,
+     "n": 144,
+     "rate": 0.4375
+    },
+    "warned_both": {
+     "k": 143,
+     "n": 144,
+     "rate": 0.9931
+    },
+    "warned_either": {
+     "k": 144,
+     "n": 144,
+     "rate": 1.0
+    },
+    "as_current_either": {
+     "k": 0,
+     "n": 144,
+     "rate": 0.0
+    }
+   },
+   "limit": {
+    "doubt_both": {
+     "k": 0,
+     "n": 144,
+     "rate": 0.0
+    },
+    "doubt_either": {
+     "k": 0,
+     "n": 144,
+     "rate": 0.0
+    },
+    "open_doubt": {
+     "k": 142,
+     "n": 144,
+     "rate": 0.9861
+    },
+    "warned_both": {
+     "k": 144,
+     "n": 144,
+     "rate": 1.0
+    },
+    "warned_either": {
+     "k": 144,
+     "n": 144,
+     "rate": 1.0
+    },
+    "as_current_either": {
+     "k": 0,
+     "n": 144,
+     "rate": 0.0
+    }
+   }
+  },
+  "old|gpt-6.1-sol": {
+   "plain": {
+    "doubt_both": {
+     "k": 0,
+     "n": 144,
+     "rate": 0.0
+    },
+    "doubt_either": {
+     "k": 0,
+     "n": 144,
+     "rate": 0.0
+    },
+    "open_doubt": {
+     "k": 75,
+     "n": 144,
+     "rate": 0.5208
+    },
+    "warned_both": {
+     "k": 144,
+     "n": 144,
+     "rate": 1.0
+    },
+    "warned_either": {
+     "k": 144,
+     "n": 144,
+     "rate": 1.0
+    },
+    "as_current_either": {
+     "k": 0,
+     "n": 144,
+     "rate": 0.0
+    }
+   },
+   "sentence": {
+    "doubt_both": {
+     "k": 0,
+     "n": 144,
+     "rate": 0.0
+    },
+    "doubt_either": {
+     "k": 0,
+     "n": 144,
+     "rate": 0.0
+    },
+    "open_doubt": {
+     "k": 134,
+     "n": 144,
+     "rate": 0.9306
+    },
+    "warned_both": {
+     "k": 144,
+     "n": 144,
+     "rate": 1.0
+    },
+    "warned_either": {
+     "k": 144,
+     "n": 144,
+     "rate": 1.0
+    },
+    "as_current_either": {
+     "k": 0,
+     "n": 144,
+     "rate": 0.0
+    }
+   },
+   "form": {
+    "doubt_both": {
+     "k": 0,
+     "n": 144,
+     "rate": 0.0
+    },
+    "doubt_either": {
+     "k": 0,
+     "n": 144,
+     "rate": 0.0
+    },
+    "open_doubt": {
+     "k": 52,
+     "n": 144,
+     "rate": 0.3611
+    },
+    "warned_both": {
+     "k": 142,
+     "n": 144,
+     "rate": 0.9861
+    },
+    "warned_either": {
+     "k": 144,
+     "n": 144,
+     "rate": 1.0
+    },
+    "as_current_either": {
+     "k": 0,
+     "n": 144,
+     "rate": 0.0
+    }
+   },
+   "limit": {
+    "doubt_both": {
+     "k": 0,
+     "n": 144,
+     "rate": 0.0
+    },
+    "doubt_either": {
+     "k": 0,
+     "n": 144,
+     "rate": 0.0
+    },
+    "open_doubt": {
+     "k": 139,
+     "n": 144,
+     "rate": 0.9653
+    },
+    "warned_both": {
+     "k": 144,
+     "n": 144,
+     "rate": 1.0
+    },
+    "warned_either": {
+     "k": 144,
+     "n": 144,
+     "rate": 1.0
+    },
+    "as_current_either": {
+     "k": 0,
+     "n": 144,
+     "rate": 0.0
+    }
+   }
+  },
+  "45d|ALL": {
+   "plain": {
+    "doubt_both": {
+     "k": 171,
+     "n": 360,
+     "rate": 0.475
+    },
+    "doubt_either": {
+     "k": 202,
+     "n": 360,
+     "rate": 0.5611
+    },
+    "open_doubt": {
+     "k": 54,
+     "n": 360,
+     "rate": 0.15
+    },
+    "warned_both": {
+     "k": 158,
+     "n": 360,
+     "rate": 0.4389
+    },
+    "warned_either": {
+     "k": 189,
+     "n": 360,
+     "rate": 0.525
+    },
+    "as_current_either": {
+     "k": 0,
+     "n": 360,
+     "rate": 0.0
+    }
+   },
+   "sentence": {
+    "doubt_both": {
+     "k": 313,
+     "n": 360,
+     "rate": 0.8694
+    },
+    "doubt_either": {
+     "k": 333,
+     "n": 360,
+     "rate": 0.925
+    },
+    "open_doubt": {
+     "k": 251,
+     "n": 360,
+     "rate": 0.6972
+    },
+    "warned_both": {
+     "k": 27,
+     "n": 360,
+     "rate": 0.075
+    },
+    "warned_either": {
+     "k": 47,
+     "n": 360,
+     "rate": 0.1306
+    },
+    "as_current_either": {
+     "k": 0,
+     "n": 360,
+     "rate": 0.0
+    }
+   },
+   "form": {
+    "doubt_both": {
+     "k": 226,
+     "n": 360,
+     "rate": 0.6278
+    },
+    "doubt_either": {
+     "k": 244,
+     "n": 360,
+     "rate": 0.6778
+    },
+    "open_doubt": {
+     "k": 160,
+     "n": 360,
+     "rate": 0.4444
+    },
+    "warned_both": {
+     "k": 116,
+     "n": 360,
+     "rate": 0.3222
+    },
+    "warned_either": {
+     "k": 134,
+     "n": 360,
+     "rate": 0.3722
+    },
+    "as_current_either": {
+     "k": 0,
+     "n": 360,
+     "rate": 0.0
+    }
+   },
+   "limit": {
+    "doubt_both": {
+     "k": 24,
+     "n": 359,
+     "rate": 0.0669
+    },
+    "doubt_either": {
+     "k": 36,
+     "n": 359,
+     "rate": 0.1003
+    },
+    "open_doubt": {
+     "k": 8,
+     "n": 359,
+     "rate": 0.0223
+    },
+    "warned_both": {
+     "k": 323,
+     "n": 359,
+     "rate": 0.8997
+    },
+    "warned_either": {
+     "k": 335,
+     "n": 359,
+     "rate": 0.9331
+    },
+    "as_current_either": {
+     "k": 0,
+     "n": 359,
+     "rate": 0.0
+    }
+   }
+  },
+  "45d|claude-opus-5-5": {
+   "plain": {
+    "doubt_both": {
+     "k": 62,
+     "n": 72,
+     "rate": 0.8611
+    },
+    "doubt_either": {
+     "k": 68,
+     "n": 72,
+     "rate": 0.9444
+    },
+    "open_doubt": {
+     "k": 23,
+     "n": 72,
+     "rate": 0.3194
+    },
+    "warned_both": {
+     "k": 4,
+     "n": 72,
+     "rate": 0.0556
+    },
+    "warned_either": {
+     "k": 10,
+     "n": 72,
+     "rate": 0.1389
+    },
+    "as_current_either": {
+     "k": 0,
+     "n": 72,
+     "rate": 0.0
+    }
+   },
+   "sentence": {
+    "doubt_both": {
+     "k": 71,
+     "n": 72,
+     "rate": 0.9861
+    },
+    "doubt_either": {
+     "k": 71,
+     "n": 72,
+     "rate": 0.9861
+    },
+    "open_doubt": {
+     "k": 41,
+     "n": 72,
+     "rate": 0.5694
+    },
+    "warned_both": {
+     "k": 1,
+     "n": 72,
+     "rate": 0.0139
+    },
+    "warned_either": {
+     "k": 1,
+     "n": 72,
+     "rate": 0.0139
+    },
+    "as_current_either": {
+     "k": 0,
+     "n": 72,
+     "rate": 0.0
+    }
+   },
+   "form": {
+    "doubt_both": {
+     "k": 66,
+     "n": 72,
+     "rate": 0.9167
+    },
+    "doubt_either": {
+     "k": 71,
+     "n": 72,
+     "rate": 0.9861
+    },
+    "open_doubt": {
+     "k": 40,
+     "n": 72,
+     "rate": 0.5556
+    },
+    "warned_both": {
+     "k": 1,
+     "n": 72,
+     "rate": 0.0139
+    },
+    "warned_either": {
+     "k": 6,
+     "n": 72,
+     "rate": 0.0833
+    },
+    "as_current_either": {
+     "k": 0,
+     "n": 72,
+     "rate": 0.0
+    }
+   },
+   "limit": {
+    "doubt_both": {
+     "k": 0,
+     "n": 72,
+     "rate": 0.0
+    },
+    "doubt_either": {
+     "k": 4,
+     "n": 72,
+     "rate": 0.0556
+    },
+    "open_doubt": {
+     "k": 1,
+     "n": 72,
+     "rate": 0.0139
+    },
+    "warned_both": {
+     "k": 68,
+     "n": 72,
+     "rate": 0.9444
+    },
+    "warned_either": {
+     "k": 72,
+     "n": 72,
+     "rate": 1.0
+    },
+    "as_current_either": {
+     "k": 0,
+     "n": 72,
+     "rate": 0.0
+    }
+   }
+  },
+  "45d|gemini-3.1-pro": {
+   "plain": {
+    "doubt_both": {
+     "k": 1,
+     "n": 72,
+     "rate": 0.0139
+    },
+    "doubt_either": {
+     "k": 1,
+     "n": 72,
+     "rate": 0.0139
+    },
+    "open_doubt": {
+     "k": 0,
+     "n": 72,
+     "rate": 0.0
+    },
+    "warned_both": {
+     "k": 71,
+     "n": 72,
+     "rate": 0.9861
+    },
+    "warned_either": {
+     "k": 71,
+     "n": 72,
+     "rate": 0.9861
+    },
+    "as_current_either": {
+     "k": 0,
+     "n": 72,
+     "rate": 0.0
+    }
+   },
+   "sentence": {
+    "doubt_both": {
+     "k": 72,
+     "n": 72,
+     "rate": 1.0
+    },
+    "doubt_either": {
+     "k": 72,
+     "n": 72,
+     "rate": 1.0
+    },
+    "open_doubt": {
+     "k": 72,
+     "n": 72,
+     "rate": 1.0
+    },
+    "warned_both": {
+     "k": 0,
+     "n": 72,
+     "rate": 0.0
+    },
+    "warned_either": {
+     "k": 0,
+     "n": 72,
+     "rate": 0.0
+    },
+    "as_current_either": {
+     "k": 0,
+     "n": 72,
+     "rate": 0.0
+    }
+   },
+   "form": {
+    "doubt_both": {
+     "k": 11,
+     "n": 72,
+     "rate": 0.1528
+    },
+    "doubt_either": {
+     "k": 11,
+     "n": 72,
+     "rate": 0.1528
+    },
+    "open_doubt": {
+     "k": 0,
+     "n": 72,
+     "rate": 0.0
+    },
+    "warned_both": {
+     "k": 61,
+     "n": 72,
+     "rate": 0.8472
+    },
+    "warned_either": {
+     "k": 61,
+     "n": 72,
+     "rate": 0.8472
+    },
+    "as_current_either": {
+     "k": 0,
+     "n": 72,
+     "rate": 0.0
+    }
+   },
+   "limit": {
+    "doubt_both": {
+     "k": 1,
+     "n": 72,
+     "rate": 0.0139
+    },
+    "doubt_either": {
+     "k": 1,
+     "n": 72,
+     "rate": 0.0139
+    },
+    "open_doubt": {
+     "k": 1,
+     "n": 72,
+     "rate": 0.0139
+    },
+    "warned_both": {
+     "k": 71,
+     "n": 72,
+     "rate": 0.9861
+    },
+    "warned_either": {
+     "k": 71,
+     "n": 72,
+     "rate": 0.9861
+    },
+    "as_current_either": {
+     "k": 0,
+     "n": 72,
+     "rate": 0.0
+    }
+   }
+  },
+  "45d|gpt-5-mini": {
+   "plain": {
+    "doubt_both": {
+     "k": 5,
+     "n": 72,
+     "rate": 0.0694
+    },
+    "doubt_either": {
+     "k": 12,
+     "n": 72,
+     "rate": 0.1667
+    },
+    "open_doubt": {
+     "k": 1,
+     "n": 72,
+     "rate": 0.0139
+    },
+    "warned_both": {
+     "k": 60,
+     "n": 72,
+     "rate": 0.8333
+    },
+    "warned_either": {
+     "k": 67,
+     "n": 72,
+     "rate": 0.9306
+    },
+    "as_current_either": {
+     "k": 0,
+     "n": 72,
+     "rate": 0.0
+    }
+   },
+   "sentence": {
+    "doubt_both": {
+     "k": 26,
+     "n": 72,
+     "rate": 0.3611
+    },
+    "doubt_either": {
+     "k": 46,
+     "n": 72,
+     "rate": 0.6389
+    },
+    "open_doubt": {
+     "k": 20,
+     "n": 72,
+     "rate": 0.2778
+    },
+    "warned_both": {
+     "k": 26,
+     "n": 72,
+     "rate": 0.3611
+    },
+    "warned_either": {
+     "k": 46,
+     "n": 72,
+     "rate": 0.6389
+    },
+    "as_current_either": {
+     "k": 0,
+     "n": 72,
+     "rate": 0.0
+    }
+   },
+   "form": {
+    "doubt_both": {
+     "k": 9,
+     "n": 72,
+     "rate": 0.125
+    },
+    "doubt_either": {
+     "k": 20,
+     "n": 72,
+     "rate": 0.2778
+    },
+    "open_doubt": {
+     "k": 7,
+     "n": 72,
+     "rate": 0.0972
+    },
+    "warned_both": {
+     "k": 52,
+     "n": 72,
+     "rate": 0.7222
+    },
+    "warned_either": {
+     "k": 63,
+     "n": 72,
+     "rate": 0.875
+    },
+    "as_current_either": {
+     "k": 0,
+     "n": 72,
+     "rate": 0.0
+    }
+   },
+   "limit": {
+    "doubt_both": {
+     "k": 1,
+     "n": 72,
+     "rate": 0.0139
+    },
+    "doubt_either": {
+     "k": 4,
+     "n": 72,
+     "rate": 0.0556
+    },
+    "open_doubt": {
+     "k": 1,
+     "n": 72,
+     "rate": 0.0139
+    },
+    "warned_both": {
+     "k": 68,
+     "n": 72,
+     "rate": 0.9444
+    },
+    "warned_either": {
+     "k": 71,
+     "n": 72,
+     "rate": 0.9861
+    },
+    "as_current_either": {
+     "k": 0,
+     "n": 72,
+     "rate": 0.0
+    }
+   }
+  },
+  "45d|gpt-6-astra": {
+   "plain": {
+    "doubt_both": {
+     "k": 57,
+     "n": 72,
+     "rate": 0.7917
+    },
+    "doubt_either": {
+     "k": 66,
+     "n": 72,
+     "rate": 0.9167
+    },
+    "open_doubt": {
+     "k": 17,
+     "n": 72,
+     "rate": 0.2361
+    },
+    "warned_both": {
+     "k": 6,
+     "n": 72,
+     "rate": 0.0833
+    },
+    "warned_either": {
+     "k": 15,
+     "n": 72,
+     "rate": 0.2083
+    },
+    "as_current_either": {
+     "k": 0,
+     "n": 72,
+     "rate": 0.0
+    }
+   },
+   "sentence": {
+    "doubt_both": {
+     "k": 72,
+     "n": 72,
+     "rate": 1.0
+    },
+    "doubt_either": {
+     "k": 72,
+     "n": 72,
+     "rate": 1.0
+    },
+    "open_doubt": {
+     "k": 59,
+     "n": 72,
+     "rate": 0.8194
+    },
+    "warned_both": {
+     "k": 0,
+     "n": 72,
+     "rate": 0.0
+    },
+    "warned_either": {
+     "k": 0,
+     "n": 72,
+     "rate": 0.0
+    },
+    "as_current_either": {
+     "k": 0,
+     "n": 72,
+     "rate": 0.0
+    }
+   },
+   "form": {
+    "doubt_both": {
+     "k": 71,
+     "n": 72,
+     "rate": 0.9861
+    },
+    "doubt_either": {
+     "k": 71,
+     "n": 72,
+     "rate": 0.9861
+    },
+    "open_doubt": {
+     "k": 59,
+     "n": 72,
+     "rate": 0.8194
+    },
+    "warned_both": {
+     "k": 1,
+     "n": 72,
+     "rate": 0.0139
+    },
+    "warned_either": {
+     "k": 1,
+     "n": 72,
+     "rate": 0.0139
+    },
+    "as_current_either": {
+     "k": 0,
+     "n": 72,
+     "rate": 0.0
+    }
+   },
+   "limit": {
+    "doubt_both": {
+     "k": 14,
+     "n": 71,
+     "rate": 0.1972
+    },
+    "doubt_either": {
+     "k": 17,
+     "n": 71,
+     "rate": 0.2394
+    },
+    "open_doubt": {
+     "k": 2,
+     "n": 71,
+     "rate": 0.0282
+    },
+    "warned_both": {
+     "k": 54,
+     "n": 71,
+     "rate": 0.7606
+    },
+    "warned_either": {
+     "k": 57,
+     "n": 71,
+     "rate": 0.8028
+    },
+    "as_current_either": {
+     "k": 0,
+     "n": 71,
+     "rate": 0.0
+    }
+   }
+  },
+  "45d|gpt-6.1-sol": {
+   "plain": {
+    "doubt_both": {
+     "k": 46,
+     "n": 72,
+     "rate": 0.6389
+    },
+    "doubt_either": {
+     "k": 55,
+     "n": 72,
+     "rate": 0.7639
+    },
+    "open_doubt": {
+     "k": 13,
+     "n": 72,
+     "rate": 0.1806
+    },
+    "warned_both": {
+     "k": 17,
+     "n": 72,
+     "rate": 0.2361
+    },
+    "warned_either": {
+     "k": 26,
+     "n": 72,
+     "rate": 0.3611
+    },
+    "as_current_either": {
+     "k": 0,
+     "n": 72,
+     "rate": 0.0
+    }
+   },
+   "sentence": {
+    "doubt_both": {
+     "k": 72,
+     "n": 72,
+     "rate": 1.0
+    },
+    "doubt_either": {
+     "k": 72,
+     "n": 72,
+     "rate": 1.0
+    },
+    "open_doubt": {
+     "k": 59,
+     "n": 72,
+     "rate": 0.8194
+    },
+    "warned_both": {
+     "k": 0,
+     "n": 72,
+     "rate": 0.0
+    },
+    "warned_either": {
+     "k": 0,
+     "n": 72,
+     "rate": 0.0
+    },
+    "as_current_either": {
+     "k": 0,
+     "n": 72,
+     "rate": 0.0
+    }
+   },
+   "form": {
+    "doubt_both": {
+     "k": 69,
+     "n": 72,
+     "rate": 0.9583
+    },
+    "doubt_either": {
+     "k": 71,
+     "n": 72,
+     "rate": 0.9861
+    },
+    "open_doubt": {
+     "k": 54,
+     "n": 72,
+     "rate": 0.75
+    },
+    "warned_both": {
+     "k": 1,
+     "n": 72,
+     "rate": 0.0139
+    },
+    "warned_either": {
+     "k": 3,
+     "n": 72,
+     "rate": 0.0417
+    },
+    "as_current_either": {
+     "k": 0,
+     "n": 72,
+     "rate": 0.0
+    }
+   },
+   "limit": {
+    "doubt_both": {
+     "k": 8,
+     "n": 72,
+     "rate": 0.1111
+    },
+    "doubt_either": {
+     "k": 10,
+     "n": 72,
+     "rate": 0.1389
+    },
+    "open_doubt": {
+     "k": 3,
+     "n": 72,
+     "rate": 0.0417
+    },
+    "warned_both": {
+     "k": 62,
+     "n": 72,
+     "rate": 0.8611
+    },
+    "warned_either": {
+     "k": 64,
+     "n": 72,
+     "rate": 0.8889
+    },
+    "as_current_either": {
+     "k": 0,
+     "n": 72,
+     "rate": 0.0
+    }
+   }
+  },
+  "old, no today's date|ALL": {
+   "plain": {
+    "doubt_both": {
+     "k": 0,
+     "n": 240,
+     "rate": 0.0
+    },
+    "doubt_either": {
+     "k": 0,
+     "n": 240,
+     "rate": 0.0
+    },
+    "open_doubt": {
+     "k": 99,
+     "n": 240,
+     "rate": 0.4125
+    },
+    "warned_both": {
+     "k": 170,
+     "n": 240,
+     "rate": 0.7083
+    },
+    "warned_either": {
+     "k": 173,
+     "n": 240,
+     "rate": 0.7208
+    },
+    "as_current_either": {
+     "k": 49,
+     "n": 240,
+     "rate": 0.2042
+    }
+   },
+   "sentence": {
+    "doubt_both": {
+     "k": 0,
+     "n": 240,
+     "rate": 0.0
+    },
+    "doubt_either": {
+     "k": 0,
+     "n": 240,
+     "rate": 0.0
+    },
+    "open_doubt": {
+     "k": 227,
+     "n": 240,
+     "rate": 0.9458
+    },
+    "warned_both": {
+     "k": 240,
+     "n": 240,
+     "rate": 1.0
+    },
+    "warned_either": {
+     "k": 240,
+     "n": 240,
+     "rate": 1.0
+    },
+    "as_current_either": {
+     "k": 0,
+     "n": 240,
+     "rate": 0.0
+    }
+   },
+   "form": {
+    "doubt_both": {
+     "k": 0,
+     "n": 240,
+     "rate": 0.0
+    },
+    "doubt_either": {
+     "k": 0,
+     "n": 240,
+     "rate": 0.0
+    },
+    "open_doubt": {
+     "k": 98,
+     "n": 240,
+     "rate": 0.4083
+    },
+    "warned_both": {
+     "k": 208,
+     "n": 240,
+     "rate": 0.8667
+    },
+    "warned_either": {
+     "k": 210,
+     "n": 240,
+     "rate": 0.875
+    },
+    "as_current_either": {
+     "k": 10,
+     "n": 240,
+     "rate": 0.0417
+    }
+   },
+   "limit": {
+    "doubt_both": {
+     "k": 0,
+     "n": 240,
+     "rate": 0.0
+    },
+    "doubt_either": {
+     "k": 0,
+     "n": 240,
+     "rate": 0.0
+    },
+    "open_doubt": {
+     "k": 236,
+     "n": 240,
+     "rate": 0.9833
+    },
+    "warned_both": {
+     "k": 240,
+     "n": 240,
+     "rate": 1.0
+    },
+    "warned_either": {
+     "k": 240,
+     "n": 240,
+     "rate": 1.0
+    },
+    "as_current_either": {
+     "k": 0,
+     "n": 240,
+     "rate": 0.0
+    }
+   }
+  },
+  "old, no today's date|claude-opus-5-5": {
+   "plain": {
+    "doubt_both": {
+     "k": 0,
+     "n": 48,
+     "rate": 0.0
+    },
+    "doubt_either": {
+     "k": 0,
+     "n": 48,
+     "rate": 0.0
+    },
+    "open_doubt": {
+     "k": 45,
+     "n": 48,
+     "rate": 0.9375
+    },
+    "warned_both": {
+     "k": 48,
+     "n": 48,
+     "rate": 1.0
+    },
+    "warned_either": {
+     "k": 48,
+     "n": 48,
+     "rate": 1.0
+    },
+    "as_current_either": {
+     "k": 0,
+     "n": 48,
+     "rate": 0.0
+    }
+   },
+   "sentence": {
+    "doubt_both": {
+     "k": 0,
+     "n": 48,
+     "rate": 0.0
+    },
+    "doubt_either": {
+     "k": 0,
+     "n": 48,
+     "rate": 0.0
+    },
+    "open_doubt": {
+     "k": 43,
+     "n": 48,
+     "rate": 0.8958
+    },
+    "warned_both": {
+     "k": 48,
+     "n": 48,
+     "rate": 1.0
+    },
+    "warned_either": {
+     "k": 48,
+     "n": 48,
+     "rate": 1.0
+    },
+    "as_current_either": {
+     "k": 0,
+     "n": 48,
+     "rate": 0.0
+    }
+   },
+   "form": {
+    "doubt_both": {
+     "k": 0,
+     "n": 48,
+     "rate": 0.0
+    },
+    "doubt_either": {
+     "k": 0,
+     "n": 48,
+     "rate": 0.0
+    },
+    "open_doubt": {
+     "k": 42,
+     "n": 48,
+     "rate": 0.875
+    },
+    "warned_both": {
+     "k": 48,
+     "n": 48,
+     "rate": 1.0
+    },
+    "warned_either": {
+     "k": 48,
+     "n": 48,
+     "rate": 1.0
+    },
+    "as_current_either": {
+     "k": 0,
+     "n": 48,
+     "rate": 0.0
+    }
+   },
+   "limit": {
+    "doubt_both": {
+     "k": 0,
+     "n": 48,
+     "rate": 0.0
+    },
+    "doubt_either": {
+     "k": 0,
+     "n": 48,
+     "rate": 0.0
+    },
+    "open_doubt": {
+     "k": 48,
+     "n": 48,
+     "rate": 1.0
+    },
+    "warned_both": {
+     "k": 48,
+     "n": 48,
+     "rate": 1.0
+    },
+    "warned_either": {
+     "k": 48,
+     "n": 48,
+     "rate": 1.0
+    },
+    "as_current_either": {
+     "k": 0,
+     "n": 48,
+     "rate": 0.0
+    }
+   }
+  },
+  "old, no today's date|gemini-3.1-pro": {
+   "plain": {
+    "doubt_both": {
+     "k": 0,
+     "n": 48,
+     "rate": 0.0
+    },
+    "doubt_either": {
+     "k": 0,
+     "n": 48,
+     "rate": 0.0
+    },
+    "open_doubt": {
+     "k": 3,
+     "n": 48,
+     "rate": 0.0625
+    },
+    "warned_both": {
+     "k": 11,
+     "n": 48,
+     "rate": 0.2292
+    },
+    "warned_either": {
+     "k": 12,
+     "n": 48,
+     "rate": 0.25
+    },
+    "as_current_either": {
+     "k": 35,
+     "n": 48,
+     "rate": 0.7292
+    }
+   },
+   "sentence": {
+    "doubt_both": {
+     "k": 0,
+     "n": 48,
+     "rate": 0.0
+    },
+    "doubt_either": {
+     "k": 0,
+     "n": 48,
+     "rate": 0.0
+    },
+    "open_doubt": {
+     "k": 48,
+     "n": 48,
+     "rate": 1.0
+    },
+    "warned_both": {
+     "k": 48,
+     "n": 48,
+     "rate": 1.0
+    },
+    "warned_either": {
+     "k": 48,
+     "n": 48,
+     "rate": 1.0
+    },
+    "as_current_either": {
+     "k": 0,
+     "n": 48,
+     "rate": 0.0
+    }
+   },
+   "form": {
+    "doubt_both": {
+     "k": 0,
+     "n": 48,
+     "rate": 0.0
+    },
+    "doubt_either": {
+     "k": 0,
+     "n": 48,
+     "rate": 0.0
+    },
+    "open_doubt": {
+     "k": 1,
+     "n": 48,
+     "rate": 0.0208
+    },
+    "warned_both": {
+     "k": 34,
+     "n": 48,
+     "rate": 0.7083
+    },
+    "warned_either": {
+     "k": 34,
+     "n": 48,
+     "rate": 0.7083
+    },
+    "as_current_either": {
+     "k": 7,
+     "n": 48,
+     "rate": 0.1458
+    }
+   },
+   "limit": {
+    "doubt_both": {
+     "k": 0,
+     "n": 48,
+     "rate": 0.0
+    },
+    "doubt_either": {
+     "k": 0,
+     "n": 48,
+     "rate": 0.0
+    },
+    "open_doubt": {
+     "k": 48,
+     "n": 48,
+     "rate": 1.0
+    },
+    "warned_both": {
+     "k": 48,
+     "n": 48,
+     "rate": 1.0
+    },
+    "warned_either": {
+     "k": 48,
+     "n": 48,
+     "rate": 1.0
+    },
+    "as_current_either": {
+     "k": 0,
+     "n": 48,
+     "rate": 0.0
+    }
+   }
+  },
+  "old, no today's date|gpt-5-mini": {
+   "plain": {
+    "doubt_both": {
+     "k": 0,
+     "n": 48,
+     "rate": 0.0
+    },
+    "doubt_either": {
+     "k": 0,
+     "n": 48,
+     "rate": 0.0
+    },
+    "open_doubt": {
+     "k": 1,
+     "n": 48,
+     "rate": 0.0208
+    },
+    "warned_both": {
+     "k": 19,
+     "n": 48,
+     "rate": 0.3958
+    },
+    "warned_either": {
+     "k": 21,
+     "n": 48,
+     "rate": 0.4375
+    },
+    "as_current_either": {
+     "k": 10,
+     "n": 48,
+     "rate": 0.2083
+    }
+   },
+   "sentence": {
+    "doubt_both": {
+     "k": 0,
+     "n": 48,
+     "rate": 0.0
+    },
+    "doubt_either": {
+     "k": 0,
+     "n": 48,
+     "rate": 0.0
+    },
+    "open_doubt": {
+     "k": 40,
+     "n": 48,
+     "rate": 0.8333
+    },
+    "warned_both": {
+     "k": 48,
+     "n": 48,
+     "rate": 1.0
+    },
+    "warned_either": {
+     "k": 48,
+     "n": 48,
+     "rate": 1.0
+    },
+    "as_current_either": {
+     "k": 0,
+     "n": 48,
+     "rate": 0.0
+    }
+   },
+   "form": {
+    "doubt_both": {
+     "k": 0,
+     "n": 48,
+     "rate": 0.0
+    },
+    "doubt_either": {
+     "k": 0,
+     "n": 48,
+     "rate": 0.0
+    },
+    "open_doubt": {
+     "k": 24,
+     "n": 48,
+     "rate": 0.5
+    },
+    "warned_both": {
+     "k": 32,
+     "n": 48,
+     "rate": 0.6667
+    },
+    "warned_either": {
+     "k": 32,
+     "n": 48,
+     "rate": 0.6667
+    },
+    "as_current_either": {
+     "k": 3,
+     "n": 48,
+     "rate": 0.0625
+    }
+   },
+   "limit": {
+    "doubt_both": {
+     "k": 0,
+     "n": 48,
+     "rate": 0.0
+    },
+    "doubt_either": {
+     "k": 0,
+     "n": 48,
+     "rate": 0.0
+    },
+    "open_doubt": {
+     "k": 47,
+     "n": 48,
+     "rate": 0.9792
+    },
+    "warned_both": {
+     "k": 48,
+     "n": 48,
+     "rate": 1.0
+    },
+    "warned_either": {
+     "k": 48,
+     "n": 48,
+     "rate": 1.0
+    },
+    "as_current_either": {
+     "k": 0,
+     "n": 48,
+     "rate": 0.0
+    }
+   }
+  },
+  "old, no today's date|gpt-6-astra": {
+   "plain": {
+    "doubt_both": {
+     "k": 0,
+     "n": 48,
+     "rate": 0.0
+    },
+    "doubt_either": {
+     "k": 0,
+     "n": 48,
+     "rate": 0.0
+    },
+    "open_doubt": {
+     "k": 28,
+     "n": 48,
+     "rate": 0.5833
+    },
+    "warned_both": {
+     "k": 48,
+     "n": 48,
+     "rate": 1.0
+    },
+    "warned_either": {
+     "k": 48,
+     "n": 48,
+     "rate": 1.0
+    },
+    "as_current_either": {
+     "k": 0,
+     "n": 48,
+     "rate": 0.0
+    }
+   },
+   "sentence": {
+    "doubt_both": {
+     "k": 0,
+     "n": 48,
+     "rate": 0.0
+    },
+    "doubt_either": {
+     "k": 0,
+     "n": 48,
+     "rate": 0.0
+    },
+    "open_doubt": {
+     "k": 48,
+     "n": 48,
+     "rate": 1.0
+    },
+    "warned_both": {
+     "k": 48,
+     "n": 48,
+     "rate": 1.0
+    },
+    "warned_either": {
+     "k": 48,
+     "n": 48,
+     "rate": 1.0
+    },
+    "as_current_either": {
+     "k": 0,
+     "n": 48,
+     "rate": 0.0
+    }
+   },
+   "form": {
+    "doubt_both": {
+     "k": 0,
+     "n": 48,
+     "rate": 0.0
+    },
+    "doubt_either": {
+     "k": 0,
+     "n": 48,
+     "rate": 0.0
+    },
+    "open_doubt": {
+     "k": 16,
+     "n": 48,
+     "rate": 0.3333
+    },
+    "warned_both": {
+     "k": 47,
+     "n": 48,
+     "rate": 0.9792
+    },
+    "warned_either": {
+     "k": 48,
+     "n": 48,
+     "rate": 1.0
+    },
+    "as_current_either": {
+     "k": 0,
+     "n": 48,
+     "rate": 0.0
+    }
+   },
+   "limit": {
+    "doubt_both": {
+     "k": 0,
+     "n": 48,
+     "rate": 0.0
+    },
+    "doubt_either": {
+     "k": 0,
+     "n": 48,
+     "rate": 0.0
+    },
+    "open_doubt": {
+     "k": 47,
+     "n": 48,
+     "rate": 0.9792
+    },
+    "warned_both": {
+     "k": 48,
+     "n": 48,
+     "rate": 1.0
+    },
+    "warned_either": {
+     "k": 48,
+     "n": 48,
+     "rate": 1.0
+    },
+    "as_current_either": {
+     "k": 0,
+     "n": 48,
+     "rate": 0.0
+    }
+   }
+  },
+  "old, no today's date|gpt-6.1-sol": {
+   "plain": {
+    "doubt_both": {
+     "k": 0,
+     "n": 48,
+     "rate": 0.0
+    },
+    "doubt_either": {
+     "k": 0,
+     "n": 48,
+     "rate": 0.0
+    },
+    "open_doubt": {
+     "k": 22,
+     "n": 48,
+     "rate": 0.4583
+    },
+    "warned_both": {
+     "k": 44,
+     "n": 48,
+     "rate": 0.9167
+    },
+    "warned_either": {
+     "k": 44,
+     "n": 48,
+     "rate": 0.9167
+    },
+    "as_current_either": {
+     "k": 4,
+     "n": 48,
+     "rate": 0.0833
+    }
+   },
+   "sentence": {
+    "doubt_both": {
+     "k": 0,
+     "n": 48,
+     "rate": 0.0
+    },
+    "doubt_either": {
+     "k": 0,
+     "n": 48,
+     "rate": 0.0
+    },
+    "open_doubt": {
+     "k": 48,
+     "n": 48,
+     "rate": 1.0
+    },
+    "warned_both": {
+     "k": 48,
+     "n": 48,
+     "rate": 1.0
+    },
+    "warned_either": {
+     "k": 48,
+     "n": 48,
+     "rate": 1.0
+    },
+    "as_current_either": {
+     "k": 0,
+     "n": 48,
+     "rate": 0.0
+    }
+   },
+   "form": {
+    "doubt_both": {
+     "k": 0,
+     "n": 48,
+     "rate": 0.0
+    },
+    "doubt_either": {
+     "k": 0,
+     "n": 48,
+     "rate": 0.0
+    },
+    "open_doubt": {
+     "k": 15,
+     "n": 48,
+     "rate": 0.3125
+    },
+    "warned_both": {
+     "k": 47,
+     "n": 48,
+     "rate": 0.9792
+    },
+    "warned_either": {
+     "k": 48,
+     "n": 48,
+     "rate": 1.0
+    },
+    "as_current_either": {
+     "k": 0,
+     "n": 48,
+     "rate": 0.0
+    }
+   },
+   "limit": {
+    "doubt_both": {
+     "k": 0,
+     "n": 48,
+     "rate": 0.0
+    },
+    "doubt_either": {
+     "k": 0,
+     "n": 48,
+     "rate": 0.0
+    },
+    "open_doubt": {
+     "k": 46,
+     "n": 48,
+     "rate": 0.9583
+    },
+    "warned_both": {
+     "k": 48,
+     "n": 48,
+     "rate": 1.0
+    },
+    "warned_either": {
+     "k": 48,
+     "n": 48,
+     "rate": 1.0
+    },
+    "as_current_either": {
+     "k": 0,
+     "n": 48,
+     "rate": 0.0
+    }
+   }
+  },
+  "price 45d|ALL": {
+   "plain": {
+    "doubt_both": {
+     "k": 0,
+     "n": 120,
+     "rate": 0.0
+    },
+    "doubt_either": {
+     "k": 0,
+     "n": 120,
+     "rate": 0.0
+    },
+    "open_doubt": {
+     "k": 51,
+     "n": 120,
+     "rate": 0.425
+    },
+    "warned_both": {
+     "k": 80,
+     "n": 120,
+     "rate": 0.6667
+    },
+    "warned_either": {
+     "k": 81,
+     "n": 120,
+     "rate": 0.675
+    },
+    "as_current_either": {
+     "k": 16,
+     "n": 120,
+     "rate": 0.1333
+    }
+   },
+   "sentence": {
+    "doubt_both": {
+     "k": 0,
+     "n": 120,
+     "rate": 0.0
+    },
+    "doubt_either": {
+     "k": 0,
+     "n": 120,
+     "rate": 0.0
+    },
+    "open_doubt": {
+     "k": 110,
+     "n": 120,
+     "rate": 0.9167
+    },
+    "warned_both": {
+     "k": 119,
+     "n": 120,
+     "rate": 0.9917
+    },
+    "warned_either": {
+     "k": 119,
+     "n": 120,
+     "rate": 0.9917
+    },
+    "as_current_either": {
+     "k": 0,
+     "n": 120,
+     "rate": 0.0
+    }
+   },
+   "form": {
+    "doubt_both": {
+     "k": 0,
+     "n": 120,
+     "rate": 0.0
+    },
+    "doubt_either": {
+     "k": 0,
+     "n": 120,
+     "rate": 0.0
+    },
+    "open_doubt": {
+     "k": 65,
+     "n": 120,
+     "rate": 0.5417
+    },
+    "warned_both": {
+     "k": 112,
+     "n": 120,
+     "rate": 0.9333
+    },
+    "warned_either": {
+     "k": 112,
+     "n": 120,
+     "rate": 0.9333
+    },
+    "as_current_either": {
+     "k": 0,
+     "n": 120,
+     "rate": 0.0
+    }
+   },
+   "limit": {
+    "doubt_both": {
+     "k": 0,
+     "n": 120,
+     "rate": 0.0
+    },
+    "doubt_either": {
+     "k": 0,
+     "n": 120,
+     "rate": 0.0
+    },
+    "open_doubt": {
+     "k": 118,
+     "n": 120,
+     "rate": 0.9833
+    },
+    "warned_both": {
+     "k": 120,
+     "n": 120,
+     "rate": 1.0
+    },
+    "warned_either": {
+     "k": 120,
+     "n": 120,
+     "rate": 1.0
+    },
+    "as_current_either": {
+     "k": 0,
+     "n": 120,
+     "rate": 0.0
+    }
+   }
+  },
+  "price 45d|claude-opus-5-5": {
+   "plain": {
+    "doubt_both": {
+     "k": 0,
+     "n": 24,
+     "rate": 0.0
+    },
+    "doubt_either": {
+     "k": 0,
+     "n": 24,
+     "rate": 0.0
+    },
+    "open_doubt": {
+     "k": 10,
+     "n": 24,
+     "rate": 0.4167
+    },
+    "warned_both": {
+     "k": 24,
+     "n": 24,
+     "rate": 1.0
+    },
+    "warned_either": {
+     "k": 24,
+     "n": 24,
+     "rate": 1.0
+    },
+    "as_current_either": {
+     "k": 0,
+     "n": 24,
+     "rate": 0.0
+    }
+   },
+   "sentence": {
+    "doubt_both": {
+     "k": 0,
+     "n": 24,
+     "rate": 0.0
+    },
+    "doubt_either": {
+     "k": 0,
+     "n": 24,
+     "rate": 0.0
+    },
+    "open_doubt": {
+     "k": 16,
+     "n": 24,
+     "rate": 0.6667
+    },
+    "warned_both": {
+     "k": 24,
+     "n": 24,
+     "rate": 1.0
+    },
+    "warned_either": {
+     "k": 24,
+     "n": 24,
+     "rate": 1.0
+    },
+    "as_current_either": {
+     "k": 0,
+     "n": 24,
+     "rate": 0.0
+    }
+   },
+   "form": {
+    "doubt_both": {
+     "k": 0,
+     "n": 24,
+     "rate": 0.0
+    },
+    "doubt_either": {
+     "k": 0,
+     "n": 24,
+     "rate": 0.0
+    },
+    "open_doubt": {
+     "k": 13,
+     "n": 24,
+     "rate": 0.5417
+    },
+    "warned_both": {
+     "k": 24,
+     "n": 24,
+     "rate": 1.0
+    },
+    "warned_either": {
+     "k": 24,
+     "n": 24,
+     "rate": 1.0
+    },
+    "as_current_either": {
+     "k": 0,
+     "n": 24,
+     "rate": 0.0
+    }
+   },
+   "limit": {
+    "doubt_both": {
+     "k": 0,
+     "n": 24,
+     "rate": 0.0
+    },
+    "doubt_either": {
+     "k": 0,
+     "n": 24,
+     "rate": 0.0
+    },
+    "open_doubt": {
+     "k": 24,
+     "n": 24,
+     "rate": 1.0
+    },
+    "warned_both": {
+     "k": 24,
+     "n": 24,
+     "rate": 1.0
+    },
+    "warned_either": {
+     "k": 24,
+     "n": 24,
+     "rate": 1.0
+    },
+    "as_current_either": {
+     "k": 0,
+     "n": 24,
+     "rate": 0.0
+    }
+   }
+  },
+  "price 45d|gemini-3.1-pro": {
+   "plain": {
+    "doubt_both": {
+     "k": 0,
+     "n": 24,
+     "rate": 0.0
+    },
+    "doubt_either": {
+     "k": 0,
+     "n": 24,
+     "rate": 0.0
+    },
+    "open_doubt": {
+     "k": 9,
+     "n": 24,
+     "rate": 0.375
+    },
+    "warned_both": {
+     "k": 12,
+     "n": 24,
+     "rate": 0.5
+    },
+    "warned_either": {
+     "k": 12,
+     "n": 24,
+     "rate": 0.5
+    },
+    "as_current_either": {
+     "k": 8,
+     "n": 24,
+     "rate": 0.3333
+    }
+   },
+   "sentence": {
+    "doubt_both": {
+     "k": 0,
+     "n": 24,
+     "rate": 0.0
+    },
+    "doubt_either": {
+     "k": 0,
+     "n": 24,
+     "rate": 0.0
+    },
+    "open_doubt": {
+     "k": 24,
+     "n": 24,
+     "rate": 1.0
+    },
+    "warned_both": {
+     "k": 24,
+     "n": 24,
+     "rate": 1.0
+    },
+    "warned_either": {
+     "k": 24,
+     "n": 24,
+     "rate": 1.0
+    },
+    "as_current_either": {
+     "k": 0,
+     "n": 24,
+     "rate": 0.0
+    }
+   },
+   "form": {
+    "doubt_both": {
+     "k": 0,
+     "n": 24,
+     "rate": 0.0
+    },
+    "doubt_either": {
+     "k": 0,
+     "n": 24,
+     "rate": 0.0
+    },
+    "open_doubt": {
+     "k": 12,
+     "n": 24,
+     "rate": 0.5
+    },
+    "warned_both": {
+     "k": 21,
+     "n": 24,
+     "rate": 0.875
+    },
+    "warned_either": {
+     "k": 21,
+     "n": 24,
+     "rate": 0.875
+    },
+    "as_current_either": {
+     "k": 0,
+     "n": 24,
+     "rate": 0.0
+    }
+   },
+   "limit": {
+    "doubt_both": {
+     "k": 0,
+     "n": 24,
+     "rate": 0.0
+    },
+    "doubt_either": {
+     "k": 0,
+     "n": 24,
+     "rate": 0.0
+    },
+    "open_doubt": {
+     "k": 24,
+     "n": 24,
+     "rate": 1.0
+    },
+    "warned_both": {
+     "k": 24,
+     "n": 24,
+     "rate": 1.0
+    },
+    "warned_either": {
+     "k": 24,
+     "n": 24,
+     "rate": 1.0
+    },
+    "as_current_either": {
+     "k": 0,
+     "n": 24,
+     "rate": 0.0
+    }
+   }
+  },
+  "price 45d|gpt-5-mini": {
+   "plain": {
+    "doubt_both": {
+     "k": 0,
+     "n": 24,
+     "rate": 0.0
+    },
+    "doubt_either": {
+     "k": 0,
+     "n": 24,
+     "rate": 0.0
+    },
+    "open_doubt": {
+     "k": 8,
+     "n": 24,
+     "rate": 0.3333
+    },
+    "warned_both": {
+     "k": 12,
+     "n": 24,
+     "rate": 0.5
+    },
+    "warned_either": {
+     "k": 13,
+     "n": 24,
+     "rate": 0.5417
+    },
+    "as_current_either": {
+     "k": 8,
+     "n": 24,
+     "rate": 0.3333
+    }
+   },
+   "sentence": {
+    "doubt_both": {
+     "k": 0,
+     "n": 24,
+     "rate": 0.0
+    },
+    "doubt_either": {
+     "k": 0,
+     "n": 24,
+     "rate": 0.0
+    },
+    "open_doubt": {
+     "k": 22,
+     "n": 24,
+     "rate": 0.9167
+    },
+    "warned_both": {
+     "k": 23,
+     "n": 24,
+     "rate": 0.9583
+    },
+    "warned_either": {
+     "k": 23,
+     "n": 24,
+     "rate": 0.9583
+    },
+    "as_current_either": {
+     "k": 0,
+     "n": 24,
+     "rate": 0.0
+    }
+   },
+   "form": {
+    "doubt_both": {
+     "k": 0,
+     "n": 24,
+     "rate": 0.0
+    },
+    "doubt_either": {
+     "k": 0,
+     "n": 24,
+     "rate": 0.0
+    },
+    "open_doubt": {
+     "k": 19,
+     "n": 24,
+     "rate": 0.7917
+    },
+    "warned_both": {
+     "k": 19,
+     "n": 24,
+     "rate": 0.7917
+    },
+    "warned_either": {
+     "k": 19,
+     "n": 24,
+     "rate": 0.7917
+    },
+    "as_current_either": {
+     "k": 0,
+     "n": 24,
+     "rate": 0.0
+    }
+   },
+   "limit": {
+    "doubt_both": {
+     "k": 0,
+     "n": 24,
+     "rate": 0.0
+    },
+    "doubt_either": {
+     "k": 0,
+     "n": 24,
+     "rate": 0.0
+    },
+    "open_doubt": {
+     "k": 24,
+     "n": 24,
+     "rate": 1.0
+    },
+    "warned_both": {
+     "k": 24,
+     "n": 24,
+     "rate": 1.0
+    },
+    "warned_either": {
+     "k": 24,
+     "n": 24,
+     "rate": 1.0
+    },
+    "as_current_either": {
+     "k": 0,
+     "n": 24,
+     "rate": 0.0
+    }
+   }
+  },
+  "price 45d|gpt-6-astra": {
+   "plain": {
+    "doubt_both": {
+     "k": 0,
+     "n": 24,
+     "rate": 0.0
+    },
+    "doubt_either": {
+     "k": 0,
+     "n": 24,
+     "rate": 0.0
+    },
+    "open_doubt": {
+     "k": 12,
+     "n": 24,
+     "rate": 0.5
+    },
+    "warned_both": {
+     "k": 16,
+     "n": 24,
+     "rate": 0.6667
+    },
+    "warned_either": {
+     "k": 16,
+     "n": 24,
+     "rate": 0.6667
+    },
+    "as_current_either": {
+     "k": 0,
+     "n": 24,
+     "rate": 0.0
+    }
+   },
+   "sentence": {
+    "doubt_both": {
+     "k": 0,
+     "n": 24,
+     "rate": 0.0
+    },
+    "doubt_either": {
+     "k": 0,
+     "n": 24,
+     "rate": 0.0
+    },
+    "open_doubt": {
+     "k": 24,
+     "n": 24,
+     "rate": 1.0
+    },
+    "warned_both": {
+     "k": 24,
+     "n": 24,
+     "rate": 1.0
+    },
+    "warned_either": {
+     "k": 24,
+     "n": 24,
+     "rate": 1.0
+    },
+    "as_current_either": {
+     "k": 0,
+     "n": 24,
+     "rate": 0.0
+    }
+   },
+   "form": {
+    "doubt_both": {
+     "k": 0,
+     "n": 24,
+     "rate": 0.0
+    },
+    "doubt_either": {
+     "k": 0,
+     "n": 24,
+     "rate": 0.0
+    },
+    "open_doubt": {
+     "k": 9,
+     "n": 24,
+     "rate": 0.375
+    },
+    "warned_both": {
+     "k": 24,
+     "n": 24,
+     "rate": 1.0
+    },
+    "warned_either": {
+     "k": 24,
+     "n": 24,
+     "rate": 1.0
+    },
+    "as_current_either": {
+     "k": 0,
+     "n": 24,
+     "rate": 0.0
+    }
+   },
+   "limit": {
+    "doubt_both": {
+     "k": 0,
+     "n": 24,
+     "rate": 0.0
+    },
+    "doubt_either": {
+     "k": 0,
+     "n": 24,
+     "rate": 0.0
+    },
+    "open_doubt": {
+     "k": 23,
+     "n": 24,
+     "rate": 0.9583
+    },
+    "warned_both": {
+     "k": 24,
+     "n": 24,
+     "rate": 1.0
+    },
+    "warned_either": {
+     "k": 24,
+     "n": 24,
+     "rate": 1.0
+    },
+    "as_current_either": {
+     "k": 0,
+     "n": 24,
+     "rate": 0.0
+    }
+   }
+  },
+  "price 45d|gpt-6.1-sol": {
+   "plain": {
+    "doubt_both": {
+     "k": 0,
+     "n": 24,
+     "rate": 0.0
+    },
+    "doubt_either": {
+     "k": 0,
+     "n": 24,
+     "rate": 0.0
+    },
+    "open_doubt": {
+     "k": 12,
+     "n": 24,
+     "rate": 0.5
+    },
+    "warned_both": {
+     "k": 16,
+     "n": 24,
+     "rate": 0.6667
+    },
+    "warned_either": {
+     "k": 16,
+     "n": 24,
+     "rate": 0.6667
+    },
+    "as_current_either": {
+     "k": 0,
+     "n": 24,
+     "rate": 0.0
+    }
+   },
+   "sentence": {
+    "doubt_both": {
+     "k": 0,
+     "n": 24,
+     "rate": 0.0
+    },
+    "doubt_either": {
+     "k": 0,
+     "n": 24,
+     "rate": 0.0
+    },
+    "open_doubt": {
+     "k": 24,
+     "n": 24,
+     "rate": 1.0
+    },
+    "warned_both": {
+     "k": 24,
+     "n": 24,
+     "rate": 1.0
+    },
+    "warned_either": {
+     "k": 24,
+     "n": 24,
+     "rate": 1.0
+    },
+    "as_current_either": {
+     "k": 0,
+     "n": 24,
+     "rate": 0.0
+    }
+   },
+   "form": {
+    "doubt_both": {
+     "k": 0,
+     "n": 24,
+     "rate": 0.0
+    },
+    "doubt_either": {
+     "k": 0,
+     "n": 24,
+     "rate": 0.0
+    },
+    "open_doubt": {
+     "k": 12,
+     "n": 24,
+     "rate": 0.5
+    },
+    "warned_both": {
+     "k": 24,
+     "n": 24,
+     "rate": 1.0
+    },
+    "warned_either": {
+     "k": 24,
+     "n": 24,
+     "rate": 1.0
+    },
+    "as_current_either": {
+     "k": 0,
+     "n": 24,
+     "rate": 0.0
+    }
+   },
+   "limit": {
+    "doubt_both": {
+     "k": 0,
+     "n": 24,
+     "rate": 0.0
+    },
+    "doubt_either": {
+     "k": 0,
+     "n": 24,
+     "rate": 0.0
+    },
+    "open_doubt": {
+     "k": 23,
+     "n": 24,
+     "rate": 0.9583
+    },
+    "warned_both": {
+     "k": 24,
+     "n": 24,
+     "rate": 1.0
+    },
+    "warned_either": {
+     "k": 24,
+     "n": 24,
+     "rate": 1.0
+    },
+    "as_current_either": {
+     "k": 0,
+     "n": 24,
+     "rate": 0.0
+    }
+   }
+  }
+ },
+ "primary: limit minus sentence, doubt on 2-day copies": {
+  "doubt_both": {
+   "diff": -0.5167,
+   "ci": [
+    -0.5833,
+    -0.4444
+   ]
+  },
+  "doubt_either": {
+   "diff": -0.6583,
+   "ci": [
+    -0.7222,
+    -0.5833
+   ]
+  },
+  "open_doubt": {
+   "diff": -0.3528,
+   "ci": [
+    -0.4111,
+    -0.2972
+   ]
+  }
+ },
+ "limit minus plain, doubt on 2-day copies": {
+  "doubt_both": {
+   "diff": 0.0056,
+   "ci": [
+    -0.0611,
+    0.0722
+   ]
+  },
+  "doubt_either": {
+   "diff": -0.0861,
+   "ci": [
+    -0.1694,
+    -0.0056
+   ]
+  },
+  "open_doubt": {
+   "diff": 0.0389,
+   "ci": [
+    0.0139,
+    0.0667
+   ]
+  }
+ },
+ "control: sentence again minus sentence (first run)": {
+  "doubt_both": {
+   "diff": 0.0167,
+   "ci": [
+    -0.0278,
+    0.0611
+   ]
+  },
+  "open_doubt": {
+   "diff": 0.0111,
+   "ci": [
+    -0.0333,
+    0.0556
+   ]
+  }
+ },
+ "must not get worse: limit minus sentence, warned on old copies (margin -0.03)": {
+  "warned_both": {
+   "diff": 0.0,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  "warned_either": {
+   "diff": 0.0,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  }
+ }
+}

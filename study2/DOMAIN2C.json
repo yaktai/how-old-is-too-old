@@ -1,0 +1,44 @@
+{
+ "doubt_2d_by_domain": {
+  "guideline|free": [
+   17,
+   120
+  ],
+  "guideline|instruction": [
+   73,
+   120
+  ],
+  "guideline|limit": [
+   34,
+   120
+  ],
+  "law|free": [
+   2,
+   120
+  ],
+  "law|instruction": [
+   66,
+   120
+  ],
+  "law|limit": [
+   6,
+   120
+  ],
+  "policy|free": [
+   19,
+   120
+  ],
+  "policy|instruction": [
+   87,
+   120
+  ],
+  "policy|limit": [
+   0,
+   120
+  ]
+ },
+ "vague sentence: doubting replies that give the date": [
+  226,
+  226
+ ]
+}

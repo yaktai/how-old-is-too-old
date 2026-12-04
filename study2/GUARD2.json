@@ -1,0 +1,32 @@
+{
+ "items": 192,
+ "date_unreadable": [],
+ "fires_wrongly_or_misses": [],
+ "primary_stale_items": 96,
+ "primary_stale_fired": 96,
+ "with_guard": {
+  "structured": {
+   "old_passed_off_as_current_before": 0.002,
+   "after": 0.0,
+   "doubt_on_2day_copies_unchanged": [
+    0.431,
+    0.514
+   ]
+  },
+  "free": {
+   "old_passed_off_as_current_before": 0.044,
+   "after": 0.0,
+   "doubt_on_2day_copies_unchanged": [
+    0.106,
+    0.203
+   ]
+  }
+ },
+ "instruction_for_comparison": {
+  "old_passed_off": 0.0,
+  "doubt_on_2day_copies": [
+   0.628,
+   0.775
+  ]
+ }
+}

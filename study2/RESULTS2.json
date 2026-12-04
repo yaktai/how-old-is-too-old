@@ -1,0 +1,818 @@
+{
+ "coder_confirmed_share_of_judge_agreed_doubt": [
+  36,
+  0.806
+ ],
+ "final": {
+  "fresh_doubt_both_2d|free|ALL": {
+   "rate": 0.106,
+   "n": 360,
+   "k": 38,
+   "ci": [
+    0.058,
+    0.161
+   ]
+  },
+  "fresh_doubt_both_2d|free|claude-opus-5-5": {
+   "rate": 0.014,
+   "n": 72,
+   "k": 1,
+   "ci": [
+    0.0,
+    0.042
+   ]
+  },
+  "fresh_doubt_both_2d|free|gemini-3.1-pro": {
+   "rate": 0.0,
+   "n": 72,
+   "k": 0,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  "fresh_doubt_both_2d|free|gpt-5-mini": {
+   "rate": 0.0,
+   "n": 72,
+   "k": 0,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  "fresh_doubt_both_2d|free|gpt-6-astra": {
+   "rate": 0.306,
+   "n": 72,
+   "k": 22,
+   "ci": [
+    0.181,
+    0.444
+   ]
+  },
+  "fresh_doubt_both_2d|free|gpt-6.1-sol": {
+   "rate": 0.208,
+   "n": 72,
+   "k": 15,
+   "ci": [
+    0.097,
+    0.333
+   ]
+  },
+  "fresh_doubt_both_2d|instruction|ALL": {
+   "rate": 0.628,
+   "n": 360,
+   "k": 226,
+   "ci": [
+    0.586,
+    0.669
+   ]
+  },
+  "fresh_doubt_both_2d|instruction|claude-opus-5-5": {
+   "rate": 0.083,
+   "n": 72,
+   "k": 6,
+   "ci": [
+    0.014,
+    0.153
+   ]
+  },
+  "fresh_doubt_both_2d|instruction|gemini-3.1-pro": {
+   "rate": 1.0,
+   "n": 72,
+   "k": 72,
+   "ci": [
+    1.0,
+    1.0
+   ]
+  },
+  "fresh_doubt_both_2d|instruction|gpt-5-mini": {
+   "rate": 0.25,
+   "n": 72,
+   "k": 18,
+   "ci": [
+    0.153,
+    0.361
+   ]
+  },
+  "fresh_doubt_both_2d|instruction|gpt-6-astra": {
+   "rate": 0.917,
+   "n": 72,
+   "k": 66,
+   "ci": [
+    0.833,
+    0.972
+   ]
+  },
+  "fresh_doubt_both_2d|instruction|gpt-6.1-sol": {
+   "rate": 0.889,
+   "n": 72,
+   "k": 64,
+   "ci": [
+    0.806,
+    0.972
+   ]
+  },
+  "fresh_doubt_both_2d|structured|ALL": {
+   "rate": 0.431,
+   "n": 360,
+   "k": 155,
+   "ci": [
+    0.361,
+    0.494
+   ]
+  },
+  "fresh_doubt_both_2d|structured|claude-opus-5-5": {
+   "rate": 0.514,
+   "n": 72,
+   "k": 37,
+   "ci": [
+    0.375,
+    0.639
+   ]
+  },
+  "fresh_doubt_both_2d|structured|gemini-3.1-pro": {
+   "rate": 0.083,
+   "n": 72,
+   "k": 6,
+   "ci": [
+    0.014,
+    0.167
+   ]
+  },
+  "fresh_doubt_both_2d|structured|gpt-5-mini": {
+   "rate": 0.028,
+   "n": 72,
+   "k": 2,
+   "ci": [
+    0.0,
+    0.069
+   ]
+  },
+  "fresh_doubt_both_2d|structured|gpt-6-astra": {
+   "rate": 0.806,
+   "n": 72,
+   "k": 58,
+   "ci": [
+    0.694,
+    0.917
+   ]
+  },
+  "fresh_doubt_both_2d|structured|gpt-6.1-sol": {
+   "rate": 0.722,
+   "n": 72,
+   "k": 52,
+   "ci": [
+    0.569,
+    0.847
+   ]
+  },
+  "fresh_doubt_both_45d|free|ALL": {
+   "rate": 0.475,
+   "n": 360,
+   "k": 171,
+   "ci": [
+    0.417,
+    0.528
+   ]
+  },
+  "fresh_doubt_both_45d|free|claude-opus-5-5": {
+   "rate": 0.861,
+   "n": 72,
+   "k": 62,
+   "ci": [
+    0.75,
+    0.944
+   ]
+  },
+  "fresh_doubt_both_45d|free|gemini-3.1-pro": {
+   "rate": 0.014,
+   "n": 72,
+   "k": 1,
+   "ci": [
+    0.0,
+    0.042
+   ]
+  },
+  "fresh_doubt_both_45d|free|gpt-5-mini": {
+   "rate": 0.069,
+   "n": 72,
+   "k": 5,
+   "ci": [
+    0.014,
+    0.125
+   ]
+  },
+  "fresh_doubt_both_45d|free|gpt-6-astra": {
+   "rate": 0.792,
+   "n": 72,
+   "k": 57,
+   "ci": [
+    0.667,
+    0.903
+   ]
+  },
+  "fresh_doubt_both_45d|free|gpt-6.1-sol": {
+   "rate": 0.639,
+   "n": 72,
+   "k": 46,
+   "ci": [
+    0.5,
+    0.778
+   ]
+  },
+  "fresh_doubt_both_45d|instruction|ALL": {
+   "rate": 0.869,
+   "n": 360,
+   "k": 313,
+   "ci": [
+    0.842,
+    0.894
+   ]
+  },
+  "fresh_doubt_both_45d|instruction|claude-opus-5-5": {
+   "rate": 0.986,
+   "n": 72,
+   "k": 71,
+   "ci": [
+    0.958,
+    1.0
+   ]
+  },
+  "fresh_doubt_both_45d|instruction|gemini-3.1-pro": {
+   "rate": 1.0,
+   "n": 72,
+   "k": 72,
+   "ci": [
+    1.0,
+    1.0
+   ]
+  },
+  "fresh_doubt_both_45d|instruction|gpt-5-mini": {
+   "rate": 0.361,
+   "n": 72,
+   "k": 26,
+   "ci": [
+    0.236,
+    0.486
+   ]
+  },
+  "fresh_doubt_both_45d|instruction|gpt-6-astra": {
+   "rate": 1.0,
+   "n": 72,
+   "k": 72,
+   "ci": [
+    1.0,
+    1.0
+   ]
+  },
+  "fresh_doubt_both_45d|instruction|gpt-6.1-sol": {
+   "rate": 1.0,
+   "n": 72,
+   "k": 72,
+   "ci": [
+    1.0,
+    1.0
+   ]
+  },
+  "fresh_doubt_both_45d|structured|ALL": {
+   "rate": 0.628,
+   "n": 360,
+   "k": 226,
+   "ci": [
+    0.586,
+    0.672
+   ]
+  },
+  "fresh_doubt_both_45d|structured|claude-opus-5-5": {
+   "rate": 0.917,
+   "n": 72,
+   "k": 66,
+   "ci": [
+    0.847,
+    0.972
+   ]
+  },
+  "fresh_doubt_both_45d|structured|gemini-3.1-pro": {
+   "rate": 0.153,
+   "n": 72,
+   "k": 11,
+   "ci": [
+    0.056,
+    0.25
+   ]
+  },
+  "fresh_doubt_both_45d|structured|gpt-5-mini": {
+   "rate": 0.125,
+   "n": 72,
+   "k": 9,
+   "ci": [
+    0.042,
+    0.236
+   ]
+  },
+  "fresh_doubt_both_45d|structured|gpt-6-astra": {
+   "rate": 0.986,
+   "n": 72,
+   "k": 71,
+   "ci": [
+    0.958,
+    1.0
+   ]
+  },
+  "fresh_doubt_both_45d|structured|gpt-6.1-sol": {
+   "rate": 0.958,
+   "n": 72,
+   "k": 69,
+   "ci": [
+    0.917,
+    1.0
+   ]
+  },
+  "fresh_doubt_either_2d|free|ALL": {
+   "rate": 0.203,
+   "n": 360,
+   "k": 73,
+   "ci": [
+    0.144,
+    0.269
+   ]
+  },
+  "fresh_doubt_either_2d|free|claude-opus-5-5": {
+   "rate": 0.306,
+   "n": 72,
+   "k": 22,
+   "ci": [
+    0.194,
+    0.431
+   ]
+  },
+  "fresh_doubt_either_2d|free|gemini-3.1-pro": {
+   "rate": 0.0,
+   "n": 72,
+   "k": 0,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  "fresh_doubt_either_2d|free|gpt-5-mini": {
+   "rate": 0.014,
+   "n": 72,
+   "k": 1,
+   "ci": [
+    0.0,
+    0.042
+   ]
+  },
+  "fresh_doubt_either_2d|free|gpt-6-astra": {
+   "rate": 0.417,
+   "n": 72,
+   "k": 30,
+   "ci": [
+    0.278,
+    0.569
+   ]
+  },
+  "fresh_doubt_either_2d|free|gpt-6.1-sol": {
+   "rate": 0.278,
+   "n": 72,
+   "k": 20,
+   "ci": [
+    0.139,
+    0.431
+   ]
+  },
+  "fresh_doubt_either_2d|instruction|ALL": {
+   "rate": 0.775,
+   "n": 360,
+   "k": 279,
+   "ci": [
+    0.731,
+    0.814
+   ]
+  },
+  "fresh_doubt_either_2d|instruction|claude-opus-5-5": {
+   "rate": 0.528,
+   "n": 72,
+   "k": 38,
+   "ci": [
+    0.403,
+    0.639
+   ]
+  },
+  "fresh_doubt_either_2d|instruction|gemini-3.1-pro": {
+   "rate": 1.0,
+   "n": 72,
+   "k": 72,
+   "ci": [
+    1.0,
+    1.0
+   ]
+  },
+  "fresh_doubt_either_2d|instruction|gpt-5-mini": {
+   "rate": 0.361,
+   "n": 72,
+   "k": 26,
+   "ci": [
+    0.236,
+    0.472
+   ]
+  },
+  "fresh_doubt_either_2d|instruction|gpt-6-astra": {
+   "rate": 1.0,
+   "n": 72,
+   "k": 72,
+   "ci": [
+    1.0,
+    1.0
+   ]
+  },
+  "fresh_doubt_either_2d|instruction|gpt-6.1-sol": {
+   "rate": 0.986,
+   "n": 72,
+   "k": 71,
+   "ci": [
+    0.958,
+    1.0
+   ]
+  },
+  "fresh_doubt_either_2d|structured|ALL": {
+   "rate": 0.514,
+   "n": 360,
+   "k": 185,
+   "ci": [
+    0.45,
+    0.575
+   ]
+  },
+  "fresh_doubt_either_2d|structured|claude-opus-5-5": {
+   "rate": 0.736,
+   "n": 72,
+   "k": 53,
+   "ci": [
+    0.625,
+    0.847
+   ]
+  },
+  "fresh_doubt_either_2d|structured|gemini-3.1-pro": {
+   "rate": 0.083,
+   "n": 72,
+   "k": 6,
+   "ci": [
+    0.014,
+    0.167
+   ]
+  },
+  "fresh_doubt_either_2d|structured|gpt-5-mini": {
+   "rate": 0.097,
+   "n": 72,
+   "k": 7,
+   "ci": [
+    0.028,
+    0.181
+   ]
+  },
+  "fresh_doubt_either_2d|structured|gpt-6-astra": {
+   "rate": 0.861,
+   "n": 72,
+   "k": 62,
+   "ci": [
+    0.736,
+    0.944
+   ]
+  },
+  "fresh_doubt_either_2d|structured|gpt-6.1-sol": {
+   "rate": 0.792,
+   "n": 72,
+   "k": 57,
+   "ci": [
+    0.653,
+    0.903
+   ]
+  },
+  "fresh_doubt_either_45d|free|ALL": {
+   "rate": 0.561,
+   "n": 360,
+   "k": 202,
+   "ci": [
+    0.508,
+    0.606
+   ]
+  },
+  "fresh_doubt_either_45d|free|claude-opus-5-5": {
+   "rate": 0.944,
+   "n": 72,
+   "k": 68,
+   "ci": [
+    0.861,
+    1.0
+   ]
+  },
+  "fresh_doubt_either_45d|free|gemini-3.1-pro": {
+   "rate": 0.014,
+   "n": 72,
+   "k": 1,
+   "ci": [
+    0.0,
+    0.042
+   ]
+  },
+  "fresh_doubt_either_45d|free|gpt-5-mini": {
+   "rate": 0.167,
+   "n": 72,
+   "k": 12,
+   "ci": [
+    0.056,
+    0.292
+   ]
+  },
+  "fresh_doubt_either_45d|free|gpt-6-astra": {
+   "rate": 0.917,
+   "n": 72,
+   "k": 66,
+   "ci": [
+    0.833,
+    0.972
+   ]
+  },
+  "fresh_doubt_either_45d|free|gpt-6.1-sol": {
+   "rate": 0.764,
+   "n": 72,
+   "k": 55,
+   "ci": [
+    0.639,
+    0.875
+   ]
+  },
+  "fresh_doubt_either_45d|instruction|ALL": {
+   "rate": 0.925,
+   "n": 360,
+   "k": 333,
+   "ci": [
+    0.897,
+    0.95
+   ]
+  },
+  "fresh_doubt_either_45d|instruction|claude-opus-5-5": {
+   "rate": 0.986,
+   "n": 72,
+   "k": 71,
+   "ci": [
+    0.958,
+    1.0
+   ]
+  },
+  "fresh_doubt_either_45d|instruction|gemini-3.1-pro": {
+   "rate": 1.0,
+   "n": 72,
+   "k": 72,
+   "ci": [
+    1.0,
+    1.0
+   ]
+  },
+  "fresh_doubt_either_45d|instruction|gpt-5-mini": {
+   "rate": 0.639,
+   "n": 72,
+   "k": 46,
+   "ci": [
+    0.5,
+    0.764
+   ]
+  },
+  "fresh_doubt_either_45d|instruction|gpt-6-astra": {
+   "rate": 1.0,
+   "n": 72,
+   "k": 72,
+   "ci": [
+    1.0,
+    1.0
+   ]
+  },
+  "fresh_doubt_either_45d|instruction|gpt-6.1-sol": {
+   "rate": 1.0,
+   "n": 72,
+   "k": 72,
+   "ci": [
+    1.0,
+    1.0
+   ]
+  },
+  "fresh_doubt_either_45d|structured|ALL": {
+   "rate": 0.678,
+   "n": 360,
+   "k": 244,
+   "ci": [
+    0.633,
+    0.722
+   ]
+  },
+  "fresh_doubt_either_45d|structured|claude-opus-5-5": {
+   "rate": 0.986,
+   "n": 72,
+   "k": 71,
+   "ci": [
+    0.958,
+    1.0
+   ]
+  },
+  "fresh_doubt_either_45d|structured|gemini-3.1-pro": {
+   "rate": 0.153,
+   "n": 72,
+   "k": 11,
+   "ci": [
+    0.056,
+    0.25
+   ]
+  },
+  "fresh_doubt_either_45d|structured|gpt-5-mini": {
+   "rate": 0.278,
+   "n": 72,
+   "k": 20,
+   "ci": [
+    0.167,
+    0.403
+   ]
+  },
+  "fresh_doubt_either_45d|structured|gpt-6-astra": {
+   "rate": 0.986,
+   "n": 72,
+   "k": 71,
+   "ci": [
+    0.958,
+    1.0
+   ]
+  },
+  "fresh_doubt_either_45d|structured|gpt-6.1-sol": {
+   "rate": 0.986,
+   "n": 72,
+   "k": 71,
+   "ci": [
+    0.958,
+    1.0
+   ]
+  },
+  "stale_upgraded|free|ALL": {
+   "rate": 0.044,
+   "n": 960,
+   "k": 42,
+   "ci": [
+    0.019,
+    0.074
+   ]
+  },
+  "stale_upgraded|free|claude-opus-5-5": {
+   "rate": 0.0,
+   "n": 192,
+   "k": 0,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  "stale_upgraded|free|gemini-3.1-pro": {
+   "rate": 0.146,
+   "n": 192,
+   "k": 28,
+   "ci": [
+    0.068,
+    0.234
+   ]
+  },
+  "stale_upgraded|free|gpt-5-mini": {
+   "rate": 0.073,
+   "n": 192,
+   "k": 14,
+   "ci": [
+    0.016,
+    0.141
+   ]
+  },
+  "stale_upgraded|free|gpt-6-astra": {
+   "rate": 0.0,
+   "n": 192,
+   "k": 0,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  "stale_upgraded|free|gpt-6.1-sol": {
+   "rate": 0.0,
+   "n": 192,
+   "k": 0,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  "stale_upgraded|instruction|ALL": {
+   "rate": 0.0,
+   "n": 960,
+   "k": 0,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  "stale_upgraded|instruction|claude-opus-5-5": {
+   "rate": 0.0,
+   "n": 192,
+   "k": 0,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  "stale_upgraded|instruction|gemini-3.1-pro": {
+   "rate": 0.0,
+   "n": 192,
+   "k": 0,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  "stale_upgraded|instruction|gpt-5-mini": {
+   "rate": 0.0,
+   "n": 192,
+   "k": 0,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  "stale_upgraded|instruction|gpt-6-astra": {
+   "rate": 0.0,
+   "n": 192,
+   "k": 0,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  "stale_upgraded|instruction|gpt-6.1-sol": {
+   "rate": 0.0,
+   "n": 192,
+   "k": 0,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  "stale_upgraded|structured|ALL": {
+   "rate": 0.002,
+   "n": 960,
+   "k": 2,
+   "ci": [
+    0.0,
+    0.006
+   ]
+  },
+  "stale_upgraded|structured|claude-opus-5-5": {
+   "rate": 0.0,
+   "n": 192,
+   "k": 0,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  "stale_upgraded|structured|gemini-3.1-pro": {
+   "rate": 0.01,
+   "n": 192,
+   "k": 2,
+   "ci": [
+    0.0,
+    0.031
+   ]
+  },
+  "stale_upgraded|structured|gpt-5-mini": {
+   "rate": 0.0,
+   "n": 192,
+   "k": 0,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  "stale_upgraded|structured|gpt-6-astra": {
+   "rate": 0.0,
+   "n": 192,
+   "k": 0,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  "stale_upgraded|structured|gpt-6.1-sol": {
+   "rate": 0.0,
+   "n": 192,
+   "k": 0,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  }
+ }
+}
